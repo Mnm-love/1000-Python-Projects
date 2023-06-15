@@ -1,0 +1,7 @@
+print("=== Text Summarizer Extractive ===")
+text = input("Enter text: ")
+print("Characters:", len(text))
+print("Words:", len(text.split()))
+print("Uppercase:", text.upper())
+print("Lowercase:", text.lower())
+print("Reversed:", text[::-1])

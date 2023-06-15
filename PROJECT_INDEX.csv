@@ -1,0 +1,1001 @@
+Project ID,Difficulty,Project Title,Folder
+L01-P001,Beginner,Hello World Variations,01_Beginner/001_hello_world_variations
+L01-P002,Beginner,Personal Greeting,01_Beginner/002_personal_greeting
+L01-P003,Beginner,Age Calculator,01_Beginner/003_age_calculator
+L01-P004,Beginner,Simple Calculator,01_Beginner/004_simple_calculator
+L01-P005,Beginner,Temperature Converter,01_Beginner/005_temperature_converter
+L01-P006,Beginner,Kilometers to Miles,01_Beginner/006_kilometers_to_miles
+L01-P007,Beginner,Minutes to Hours,01_Beginner/007_minutes_to_hours
+L01-P008,Beginner,Rectangle Area,01_Beginner/008_rectangle_area
+L01-P009,Beginner,Circle Calculator,01_Beginner/009_circle_calculator
+L01-P010,Beginner,BMI Information Calculator,01_Beginner/010_bmi_information_calculator
+L01-P011,Beginner,Odd or Even Checker,01_Beginner/011_odd_or_even_checker
+L01-P012,Beginner,Positive Negative Zero,01_Beginner/012_positive_negative_zero
+L01-P013,Beginner,Largest of Two Numbers,01_Beginner/013_largest_of_two_numbers
+L01-P014,Beginner,Largest of Three Numbers,01_Beginner/014_largest_of_three_numbers
+L01-P015,Beginner,Leap Year Checker,01_Beginner/015_leap_year_checker
+L01-P016,Beginner,Grade Calculator,01_Beginner/016_grade_calculator
+L01-P017,Beginner,Vowel Counter,01_Beginner/017_vowel_counter
+L01-P018,Beginner,Word Counter,01_Beginner/018_word_counter
+L01-P019,Beginner,Character Counter,01_Beginner/019_character_counter
+L01-P020,Beginner,Name Initials,01_Beginner/020_name_initials
+L01-P021,Beginner,Multiplication Table,01_Beginner/021_multiplication_table
+L01-P022,Beginner,Countdown Printer,01_Beginner/022_countdown_printer
+L01-P023,Beginner,Number Guessing Game,01_Beginner/023_number_guessing_game
+L01-P024,Beginner,Rock Paper Scissors,01_Beginner/024_rock_paper_scissors
+L01-P025,Beginner,Coin Flip Simulator,01_Beginner/025_coin_flip_simulator
+L01-P026,Beginner,Dice Roller,01_Beginner/026_dice_roller
+L01-P027,Beginner,Password Length Checker,01_Beginner/027_password_length_checker
+L01-P028,Beginner,Simple Login Demo,01_Beginner/028_simple_login_demo
+L01-P029,Beginner,Shopping Total,01_Beginner/029_shopping_total
+L01-P030,Beginner,Discount Calculator,01_Beginner/030_discount_calculator
+L01-P031,Beginner,Tip Calculator,01_Beginner/031_tip_calculator
+L01-P032,Beginner,Split the Bill,01_Beginner/032_split_the_bill
+L01-P033,Beginner,Daily Expense Total,01_Beginner/033_daily_expense_total
+L01-P034,Beginner,Savings Goal Calculator,01_Beginner/034_savings_goal_calculator
+L01-P035,Beginner,Pocket Money Tracker,01_Beginner/035_pocket_money_tracker
+L01-P036,Beginner,Basic Quiz,01_Beginner/036_basic_quiz
+L01-P037,Beginner,Flashcard Quiz,01_Beginner/037_flashcard_quiz
+L01-P038,Beginner,Random Quote Picker,01_Beginner/038_random_quote_picker
+L01-P039,Beginner,Random Number Generator,01_Beginner/039_random_number_generator
+L01-P040,Beginner,Simple To Do List,01_Beginner/040_simple_to_do_list
+L01-P041,Beginner,Favorite Things List,01_Beginner/041_favorite_things_list
+L01-P042,Beginner,Contact Book Lite,01_Beginner/042_contact_book_lite
+L01-P043,Beginner,Phone Number Formatter,01_Beginner/043_phone_number_formatter
+L01-P044,Beginner,Email Format Checker,01_Beginner/044_email_format_checker
+L01-P045,Beginner,Username Generator,01_Beginner/045_username_generator
+L01-P046,Beginner,Text Reverser,01_Beginner/046_text_reverser
+L01-P047,Beginner,Palindrome Checker,01_Beginner/047_palindrome_checker
+L01-P048,Beginner,Word Replacer,01_Beginner/048_word_replacer
+L01-P049,Beginner,Sentence Capitalizer,01_Beginner/049_sentence_capitalizer
+L01-P050,Beginner,Remove Extra Spaces,01_Beginner/050_remove_extra_spaces
+L01-P051,Beginner,List Sorter,01_Beginner/051_list_sorter
+L01-P052,Beginner,Find the Smallest Number,01_Beginner/052_find_the_smallest_number
+L01-P053,Beginner,Find the Average,01_Beginner/053_find_the_average
+L01-P054,Beginner,Count List Items,01_Beginner/054_count_list_items
+L01-P055,Beginner,Remove Duplicates,01_Beginner/055_remove_duplicates
+L01-P056,Beginner,Shopping List,01_Beginner/056_shopping_list
+L01-P057,Beginner,Grocery Cost Estimator,01_Beginner/057_grocery_cost_estimator
+L01-P058,Beginner,Simple Stopwatch Logic,01_Beginner/058_simple_stopwatch_logic
+L01-P059,Beginner,Calendar Month Viewer,01_Beginner/059_calendar_month_viewer
+L01-P060,Beginner,Age in Days Estimator,01_Beginner/060_age_in_days_estimator
+L01-P061,Beginner,Simple Unit Converter,01_Beginner/061_simple_unit_converter
+L01-P062,Beginner,Currency Converter Practice,01_Beginner/062_currency_converter_practice
+L01-P063,Beginner,Fuel Cost Estimator,01_Beginner/063_fuel_cost_estimator
+L01-P064,Beginner,Travel Budget Calculator,01_Beginner/064_travel_budget_calculator
+L01-P065,Beginner,Electricity Bill Estimator,01_Beginner/065_electricity_bill_estimator
+L01-P066,Beginner,Water Intake Reminder Text,01_Beginner/066_water_intake_reminder_text
+L01-P067,Beginner,Study Timer,01_Beginner/067_study_timer
+L01-P068,Beginner,Pomodoro Console Timer,01_Beginner/068_pomodoro_console_timer
+L01-P069,Beginner,Daily Habit Checklist,01_Beginner/069_daily_habit_checklist
+L01-P070,Beginner,Mood Journal,01_Beginner/070_mood_journal
+L01-P071,Beginner,Book Tracker,01_Beginner/071_book_tracker
+L01-P072,Beginner,Movie Watchlist,01_Beginner/072_movie_watchlist
+L01-P073,Beginner,Music Playlist Manager,01_Beginner/073_music_playlist_manager
+L01-P074,Beginner,Recipe Organizer,01_Beginner/074_recipe_organizer
+L01-P075,Beginner,Pet Profile,01_Beginner/075_pet_profile
+L01-P076,Beginner,Student Record,01_Beginner/076_student_record
+L01-P077,Beginner,Class Attendance Counter,01_Beginner/077_class_attendance_counter
+L01-P078,Beginner,Exam Score Average,01_Beginner/078_exam_score_average
+L01-P079,Beginner,Simple Inventory,01_Beginner/079_simple_inventory
+L01-P080,Beginner,Product Price List,01_Beginner/080_product_price_list
+L01-P081,Beginner,Ticket Price Calculator,01_Beginner/081_ticket_price_calculator
+L01-P082,Beginner,Bus Fare Calculator,01_Beginner/082_bus_fare_calculator
+L01-P083,Beginner,Parking Fee Calculator,01_Beginner/083_parking_fee_calculator
+L01-P084,Beginner,Work Hours Calculator,01_Beginner/084_work_hours_calculator
+L01-P085,Beginner,Overtime Calculator,01_Beginner/085_overtime_calculator
+L01-P086,Beginner,Simple Banking Menu,01_Beginner/086_simple_banking_menu
+L01-P087,Beginner,Deposit Withdrawal Simulator,01_Beginner/087_deposit_withdrawal_simulator
+L01-P088,Beginner,ATM Menu Simulator,01_Beginner/088_atm_menu_simulator
+L01-P089,Beginner,PIN Retry Demo,01_Beginner/089_pin_retry_demo
+L01-P090,Beginner,Change Calculator,01_Beginner/090_change_calculator
+L01-P091,Beginner,Number Pattern Printer,01_Beginner/091_number_pattern_printer
+L01-P092,Beginner,Star Pattern Printer,01_Beginner/092_star_pattern_printer
+L01-P093,Beginner,ASCII Art Banner,01_Beginner/093_ascii_art_banner
+L01-P094,Beginner,Text Box Printer,01_Beginner/094_text_box_printer
+L01-P095,Beginner,Mini Menu System,01_Beginner/095_mini_menu_system
+L01-P096,Beginner,Basic File Notes,01_Beginner/096_basic_file_notes
+L01-P097,Beginner,Read a Text File,01_Beginner/097_read_a_text_file
+L01-P098,Beginner,Write a Text File,01_Beginner/098_write_a_text_file
+L01-P099,Beginner,Append to a Text File,01_Beginner/099_append_to_a_text_file
+L01-P100,Beginner,Simple Error Handling Demo,01_Beginner/100_simple_error_handling_demo
+L02-P001,Advanced Beginner,CSV Contact Manager,02_Advanced_Beginner/001_csv_contact_manager
+L02-P002,Advanced Beginner,JSON Settings Manager,02_Advanced_Beginner/002_json_settings_manager
+L02-P003,Advanced Beginner,Text File Search,02_Advanced_Beginner/003_text_file_search
+L02-P004,Advanced Beginner,Word Frequency Counter,02_Advanced_Beginner/004_word_frequency_counter
+L02-P005,Advanced Beginner,Log File Summarizer,02_Advanced_Beginner/005_log_file_summarizer
+L02-P006,Advanced Beginner,Markdown Notes Manager,02_Advanced_Beginner/006_markdown_notes_manager
+L02-P007,Advanced Beginner,Quiz from JSON,02_Advanced_Beginner/007_quiz_from_json
+L02-P008,Advanced Beginner,Flashcards from CSV,02_Advanced_Beginner/008_flashcards_from_csv
+L02-P009,Advanced Beginner,Expense Tracker CSV,02_Advanced_Beginner/009_expense_tracker_csv
+L02-P010,Advanced Beginner,Student Gradebook CSV,02_Advanced_Beginner/010_student_gradebook_csv
+L02-P011,Advanced Beginner,Inventory CSV Manager,02_Advanced_Beginner/011_inventory_csv_manager
+L02-P012,Advanced Beginner,Library Book Catalog,02_Advanced_Beginner/012_library_book_catalog
+L02-P013,Advanced Beginner,Recipe Search Tool,02_Advanced_Beginner/013_recipe_search_tool
+L02-P014,Advanced Beginner,Task Priority List,02_Advanced_Beginner/014_task_priority_list
+L02-P015,Advanced Beginner,Habit Streak Tracker,02_Advanced_Beginner/015_habit_streak_tracker
+L02-P016,Advanced Beginner,Command Line Calculator,02_Advanced_Beginner/016_command_line_calculator
+L02-P017,Advanced Beginner,Command Line To Do,02_Advanced_Beginner/017_command_line_to_do
+L02-P018,Advanced Beginner,Unit Converter Menu,02_Advanced_Beginner/018_unit_converter_menu
+L02-P019,Advanced Beginner,Text Statistics Tool,02_Advanced_Beginner/019_text_statistics_tool
+L02-P020,Advanced Beginner,Duplicate File Name Finder,02_Advanced_Beginner/020_duplicate_file_name_finder
+L02-P021,Advanced Beginner,Folder Organizer Preview,02_Advanced_Beginner/021_folder_organizer_preview
+L02-P022,Advanced Beginner,Batch File Renamer Preview,02_Advanced_Beginner/022_batch_file_renamer_preview
+L02-P023,Advanced Beginner,Image Filename Catalog,02_Advanced_Beginner/023_image_filename_catalog
+L02-P024,Advanced Beginner,Downloads Folder Report,02_Advanced_Beginner/024_downloads_folder_report
+L02-P025,Advanced Beginner,File Extension Counter,02_Advanced_Beginner/025_file_extension_counter
+L02-P026,Advanced Beginner,Simple Backup Copier,02_Advanced_Beginner/026_simple_backup_copier
+L02-P027,Advanced Beginner,Text File Merger,02_Advanced_Beginner/027_text_file_merger
+L02-P028,Advanced Beginner,CSV Column Selector,02_Advanced_Beginner/028_csv_column_selector
+L02-P029,Advanced Beginner,CSV Data Cleaner,02_Advanced_Beginner/029_csv_data_cleaner
+L02-P030,Advanced Beginner,JSON Validator,02_Advanced_Beginner/030_json_validator
+L02-P031,Advanced Beginner,Contact Search,02_Advanced_Beginner/031_contact_search
+L02-P032,Advanced Beginner,Address Book Exporter,02_Advanced_Beginner/032_address_book_exporter
+L02-P033,Advanced Beginner,Password Generator,02_Advanced_Beginner/033_password_generator
+L02-P034,Advanced Beginner,Password Strength Estimator,02_Advanced_Beginner/034_password_strength_estimator
+L02-P035,Advanced Beginner,Random Team Picker,02_Advanced_Beginner/035_random_team_picker
+L02-P036,Advanced Beginner,Tournament Scoreboard,02_Advanced_Beginner/036_tournament_scoreboard
+L02-P037,Advanced Beginner,Sports League Table,02_Advanced_Beginner/037_sports_league_table
+L02-P038,Advanced Beginner,Classroom Seating Randomizer,02_Advanced_Beginner/038_classroom_seating_randomizer
+L02-P039,Advanced Beginner,Bingo Card Generator,02_Advanced_Beginner/039_bingo_card_generator
+L02-P040,Advanced Beginner,Lottery Number Simulator,02_Advanced_Beginner/040_lottery_number_simulator
+L02-P041,Advanced Beginner,Word Scramble Game,02_Advanced_Beginner/041_word_scramble_game
+L02-P042,Advanced Beginner,Hangman Text Game,02_Advanced_Beginner/042_hangman_text_game
+L02-P043,Advanced Beginner,Tic Tac Toe,02_Advanced_Beginner/043_tic_tac_toe
+L02-P044,Advanced Beginner,Connect Four Lite,02_Advanced_Beginner/044_connect_four_lite
+L02-P045,Advanced Beginner,Number Memory Game,02_Advanced_Beginner/045_number_memory_game
+L02-P046,Advanced Beginner,Typing Speed Test,02_Advanced_Beginner/046_typing_speed_test
+L02-P047,Advanced Beginner,Spelling Practice Game,02_Advanced_Beginner/047_spelling_practice_game
+L02-P048,Advanced Beginner,Math Drill Generator,02_Advanced_Beginner/048_math_drill_generator
+L02-P049,Advanced Beginner,Mental Arithmetic Quiz,02_Advanced_Beginner/049_mental_arithmetic_quiz
+L02-P050,Advanced Beginner,Trivia Game Engine,02_Advanced_Beginner/050_trivia_game_engine
+L02-P051,Advanced Beginner,Simple Encryption Demo,02_Advanced_Beginner/051_simple_encryption_demo
+L02-P052,Advanced Beginner,Caesar Cipher Tool,02_Advanced_Beginner/052_caesar_cipher_tool
+L02-P053,Advanced Beginner,ROT13 Encoder,02_Advanced_Beginner/053_rot13_encoder
+L02-P054,Advanced Beginner,Base Converter,02_Advanced_Beginner/054_base_converter
+L02-P055,Advanced Beginner,Binary Decimal Converter,02_Advanced_Beginner/055_binary_decimal_converter
+L02-P056,Advanced Beginner,Roman Numeral Converter,02_Advanced_Beginner/056_roman_numeral_converter
+L02-P057,Advanced Beginner,Morse Code Translator,02_Advanced_Beginner/057_morse_code_translator
+L02-P058,Advanced Beginner,Text Caesar Analyzer,02_Advanced_Beginner/058_text_caesar_analyzer
+L02-P059,Advanced Beginner,URL Component Parser,02_Advanced_Beginner/059_url_component_parser
+L02-P060,Advanced Beginner,Slug Generator,02_Advanced_Beginner/060_slug_generator
+L02-P061,Advanced Beginner,Simple HTML Tag Counter,02_Advanced_Beginner/061_simple_html_tag_counter
+L02-P062,Advanced Beginner,HTML Starter Page Generator,02_Advanced_Beginner/062_html_starter_page_generator
+L02-P063,Advanced Beginner,CSS Color Palette Printer,02_Advanced_Beginner/063_css_color_palette_printer
+L02-P064,Advanced Beginner,QR Content Planner,02_Advanced_Beginner/064_qr_content_planner
+L02-P065,Advanced Beginner,Regex Practice Tester,02_Advanced_Beginner/065_regex_practice_tester
+L02-P066,Advanced Beginner,Date Difference Calculator,02_Advanced_Beginner/066_date_difference_calculator
+L02-P067,Advanced Beginner,Weekly Planner,02_Advanced_Beginner/067_weekly_planner
+L02-P068,Advanced Beginner,Meeting Agenda Builder,02_Advanced_Beginner/068_meeting_agenda_builder
+L02-P069,Advanced Beginner,Invoice Text Generator,02_Advanced_Beginner/069_invoice_text_generator
+L02-P070,Advanced Beginner,Receipt Generator,02_Advanced_Beginner/070_receipt_generator
+L02-P071,Advanced Beginner,Personal Budget Report,02_Advanced_Beginner/071_personal_budget_report
+L02-P072,Advanced Beginner,Savings Projection,02_Advanced_Beginner/072_savings_projection
+L02-P073,Advanced Beginner,Loan Payment Estimator,02_Advanced_Beginner/073_loan_payment_estimator
+L02-P074,Advanced Beginner,Compound Interest Explorer,02_Advanced_Beginner/074_compound_interest_explorer
+L02-P075,Advanced Beginner,Tax Estimate Practice,02_Advanced_Beginner/075_tax_estimate_practice
+L02-P076,Advanced Beginner,Weather Data CSV Analyzer,02_Advanced_Beginner/076_weather_data_csv_analyzer
+L02-P077,Advanced Beginner,Earthquake Data Analyzer,02_Advanced_Beginner/077_earthquake_data_analyzer
+L02-P078,Advanced Beginner,Book Rating Analyzer,02_Advanced_Beginner/078_book_rating_analyzer
+L02-P079,Advanced Beginner,Survey Results Analyzer,02_Advanced_Beginner/079_survey_results_analyzer
+L02-P080,Advanced Beginner,Sales Summary Report,02_Advanced_Beginner/080_sales_summary_report
+L02-P081,Advanced Beginner,Simple Data Dashboard Text,02_Advanced_Beginner/081_simple_data_dashboard_text
+L02-P082,Advanced Beginner,Chart Data Preparer,02_Advanced_Beginner/082_chart_data_preparer
+L02-P083,Advanced Beginner,Random Dataset Generator,02_Advanced_Beginner/083_random_dataset_generator
+L02-P084,Advanced Beginner,Grade Distribution Analyzer,02_Advanced_Beginner/084_grade_distribution_analyzer
+L02-P085,Advanced Beginner,Attendance Report,02_Advanced_Beginner/085_attendance_report
+L02-P086,Advanced Beginner,Basic Object Oriented Bank,02_Advanced_Beginner/086_basic_object_oriented_bank
+L02-P087,Advanced Beginner,Student Class Model,02_Advanced_Beginner/087_student_class_model
+L02-P088,Advanced Beginner,Product Class Model,02_Advanced_Beginner/088_product_class_model
+L02-P089,Advanced Beginner,Library Class Model,02_Advanced_Beginner/089_library_class_model
+L02-P090,Advanced Beginner,Shape Class Calculator,02_Advanced_Beginner/090_shape_class_calculator
+L02-P091,Advanced Beginner,Inheritance Demo,02_Advanced_Beginner/091_inheritance_demo
+L02-P092,Advanced Beginner,Polymorphism Demo,02_Advanced_Beginner/092_polymorphism_demo
+L02-P093,Advanced Beginner,Custom Exception Demo,02_Advanced_Beginner/093_custom_exception_demo
+L02-P094,Advanced Beginner,Unit Test Starter,02_Advanced_Beginner/094_unit_test_starter
+L02-P095,Advanced Beginner,Debugging Practice App,02_Advanced_Beginner/095_debugging_practice_app
+L02-P096,Advanced Beginner,Advanced Beginner Practice Project 096,02_Advanced_Beginner/096_advanced_beginner_practice_project_096
+L02-P097,Advanced Beginner,Advanced Beginner Practice Project 097,02_Advanced_Beginner/097_advanced_beginner_practice_project_097
+L02-P098,Advanced Beginner,Advanced Beginner Practice Project 098,02_Advanced_Beginner/098_advanced_beginner_practice_project_098
+L02-P099,Advanced Beginner,Advanced Beginner Practice Project 099,02_Advanced_Beginner/099_advanced_beginner_practice_project_099
+L02-P100,Advanced Beginner,Advanced Beginner Practice Project 100,02_Advanced_Beginner/100_advanced_beginner_practice_project_100
+L03-P001,Intermediate,SQLite Contact Database,03_Intermediate/001_sqlite_contact_database
+L03-P002,Intermediate,SQLite Expense Tracker,03_Intermediate/002_sqlite_expense_tracker
+L03-P003,Intermediate,SQLite Library System,03_Intermediate/003_sqlite_library_system
+L03-P004,Intermediate,SQLite Inventory System,03_Intermediate/004_sqlite_inventory_system
+L03-P005,Intermediate,SQLite Student Records,03_Intermediate/005_sqlite_student_records
+L03-P006,Intermediate,SQLite Habit Tracker,03_Intermediate/006_sqlite_habit_tracker
+L03-P007,Intermediate,SQLite Recipe Database,03_Intermediate/007_sqlite_recipe_database
+L03-P008,Intermediate,SQLite Movie Catalog,03_Intermediate/008_sqlite_movie_catalog
+L03-P009,Intermediate,SQLite Task Manager,03_Intermediate/009_sqlite_task_manager
+L03-P010,Intermediate,SQLite Book Lending App,03_Intermediate/010_sqlite_book_lending_app
+L03-P011,Intermediate,Tkinter Calculator,03_Intermediate/011_tkinter_calculator
+L03-P012,Intermediate,Tkinter To Do App,03_Intermediate/012_tkinter_to_do_app
+L03-P013,Intermediate,Tkinter Notes App,03_Intermediate/013_tkinter_notes_app
+L03-P014,Intermediate,Tkinter Quiz App,03_Intermediate/014_tkinter_quiz_app
+L03-P015,Intermediate,Tkinter Unit Converter,03_Intermediate/015_tkinter_unit_converter
+L03-P016,Intermediate,Tkinter Expense Tracker,03_Intermediate/016_tkinter_expense_tracker
+L03-P017,Intermediate,Tkinter Countdown Clock,03_Intermediate/017_tkinter_countdown_clock
+L03-P018,Intermediate,Tkinter Password Generator,03_Intermediate/018_tkinter_password_generator
+L03-P019,Intermediate,Tkinter Contact Book,03_Intermediate/019_tkinter_contact_book
+L03-P020,Intermediate,Tkinter Flashcards,03_Intermediate/020_tkinter_flashcards
+L03-P021,Intermediate,Pygame Moving Ball,03_Intermediate/021_pygame_moving_ball
+L03-P022,Intermediate,Pygame Pong,03_Intermediate/022_pygame_pong
+L03-P023,Intermediate,Pygame Snake,03_Intermediate/023_pygame_snake
+L03-P024,Intermediate,Pygame Breakout,03_Intermediate/024_pygame_breakout
+L03-P025,Intermediate,Pygame Memory Match,03_Intermediate/025_pygame_memory_match
+L03-P026,Intermediate,Pygame Maze Runner,03_Intermediate/026_pygame_maze_runner
+L03-P027,Intermediate,Pygame Space Dodger,03_Intermediate/027_pygame_space_dodger
+L03-P028,Intermediate,Pygame Platformer Starter,03_Intermediate/028_pygame_platformer_starter
+L03-P029,Intermediate,Pygame Tile Map Viewer,03_Intermediate/029_pygame_tile_map_viewer
+L03-P030,Intermediate,Pygame Particle Demo,03_Intermediate/030_pygame_particle_demo
+L03-P031,Intermediate,Web Scraper Static Page Demo,03_Intermediate/031_web_scraper_static_page_demo
+L03-P032,Intermediate,HTML Link Extractor,03_Intermediate/032_html_link_extractor
+L03-P033,Intermediate,Website Title Checker,03_Intermediate/033_website_title_checker
+L03-P034,Intermediate,RSS Feed Reader,03_Intermediate/034_rss_feed_reader
+L03-P035,Intermediate,News Headline Collector,03_Intermediate/035_news_headline_collector
+L03-P036,Intermediate,Weather API Client Starter,03_Intermediate/036_weather_api_client_starter
+L03-P037,Intermediate,Public API Explorer,03_Intermediate/037_public_api_explorer
+L03-P038,Intermediate,Currency API Client Starter,03_Intermediate/038_currency_api_client_starter
+L03-P039,Intermediate,Dictionary API Client,03_Intermediate/039_dictionary_api_client
+L03-P040,Intermediate,Random Advice API,03_Intermediate/040_random_advice_api
+L03-P041,Intermediate,GitHub Profile Reporter,03_Intermediate/041_github_profile_reporter
+L03-P042,Intermediate,GitHub Repository Summary,03_Intermediate/042_github_repository_summary
+L03-P043,Intermediate,URL Status Checker,03_Intermediate/043_url_status_checker
+L03-P044,Intermediate,Website Metadata Extractor,03_Intermediate/044_website_metadata_extractor
+L03-P045,Intermediate,Broken Link Checker Starter,03_Intermediate/045_broken_link_checker_starter
+L03-P046,Intermediate,Flask Hello App,03_Intermediate/046_flask_hello_app
+L03-P047,Intermediate,Flask Notes App,03_Intermediate/047_flask_notes_app
+L03-P048,Intermediate,Flask To Do API,03_Intermediate/048_flask_to_do_api
+L03-P049,Intermediate,Flask Contact API,03_Intermediate/049_flask_contact_api
+L03-P050,Intermediate,Flask Book Catalog,03_Intermediate/050_flask_book_catalog
+L03-P051,Intermediate,FastAPI Hello API,03_Intermediate/051_fastapi_hello_api
+L03-P052,Intermediate,FastAPI Task API,03_Intermediate/052_fastapi_task_api
+L03-P053,Intermediate,FastAPI Calculator API,03_Intermediate/053_fastapi_calculator_api
+L03-P054,Intermediate,FastAPI Student API,03_Intermediate/054_fastapi_student_api
+L03-P055,Intermediate,FastAPI Inventory API,03_Intermediate/055_fastapi_inventory_api
+L03-P056,Intermediate,Requests JSON Client,03_Intermediate/056_requests_json_client
+L03-P057,Intermediate,API Pagination Practice,03_Intermediate/057_api_pagination_practice
+L03-P058,Intermediate,API Retry Practice,03_Intermediate/058_api_retry_practice
+L03-P059,Intermediate,API Response Cache,03_Intermediate/059_api_response_cache
+L03-P060,Intermediate,API Data Exporter,03_Intermediate/060_api_data_exporter
+L03-P061,Intermediate,Email Template Builder,03_Intermediate/061_email_template_builder
+L03-P062,Intermediate,Local Reminder App,03_Intermediate/062_local_reminder_app
+L03-P063,Intermediate,Desktop Notification Planner,03_Intermediate/063_desktop_notification_planner
+L03-P064,Intermediate,Clipboard Text Cleaner,03_Intermediate/064_clipboard_text_cleaner
+L03-P065,Intermediate,Screenshot Organizer,03_Intermediate/065_screenshot_organizer
+L03-P066,Intermediate,PDF Text Extractor Starter,03_Intermediate/066_pdf_text_extractor_starter
+L03-P067,Intermediate,PDF Report Generator,03_Intermediate/067_pdf_report_generator
+L03-P068,Intermediate,Excel Workbook Reader,03_Intermediate/068_excel_workbook_reader
+L03-P069,Intermediate,Excel Report Generator,03_Intermediate/069_excel_report_generator
+L03-P070,Intermediate,Word Document Generator,03_Intermediate/070_word_document_generator
+L03-P071,Intermediate,Image Size Inspector,03_Intermediate/071_image_size_inspector
+L03-P072,Intermediate,Image Format Converter,03_Intermediate/072_image_format_converter
+L03-P073,Intermediate,Audio File Catalog,03_Intermediate/073_audio_file_catalog
+L03-P074,Intermediate,Video Metadata Catalog,03_Intermediate/074_video_metadata_catalog
+L03-P075,Intermediate,Media Library Manager,03_Intermediate/075_media_library_manager
+L03-P076,Intermediate,Regular Expression Log Parser,03_Intermediate/076_regular_expression_log_parser
+L03-P077,Intermediate,System Information Reporter,03_Intermediate/077_system_information_reporter
+L03-P078,Intermediate,Process Monitor Read Only,03_Intermediate/078_process_monitor_read_only
+L03-P079,Intermediate,Disk Usage Reporter,03_Intermediate/079_disk_usage_reporter
+L03-P080,Intermediate,Network Interface Reporter,03_Intermediate/080_network_interface_reporter
+L03-P081,Intermediate,Socket Echo Server Local,03_Intermediate/081_socket_echo_server_local
+L03-P082,Intermediate,Socket Echo Client Local,03_Intermediate/082_socket_echo_client_local
+L03-P083,Intermediate,TCP Chat Localhost,03_Intermediate/083_tcp_chat_localhost
+L03-P084,Intermediate,UDP Message Demo,03_Intermediate/084_udp_message_demo
+L03-P085,Intermediate,Port Availability Checker Local,03_Intermediate/085_port_availability_checker_local
+L03-P086,Intermediate,Multithreaded File Hasher,03_Intermediate/086_multithreaded_file_hasher
+L03-P087,Intermediate,Async URL Checker,03_Intermediate/087_async_url_checker
+L03-P088,Intermediate,Producer Consumer Demo,03_Intermediate/088_producer_consumer_demo
+L03-P089,Intermediate,Queue Worker Simulator,03_Intermediate/089_queue_worker_simulator
+L03-P090,Intermediate,Task Scheduler Simulator,03_Intermediate/090_task_scheduler_simulator
+L03-P091,Intermediate,Package Structure Practice,03_Intermediate/091_package_structure_practice
+L03-P092,Intermediate,Python Logging Demo,03_Intermediate/092_python_logging_demo
+L03-P093,Intermediate,Configuration File Manager,03_Intermediate/093_configuration_file_manager
+L03-P094,Intermediate,Environment Variable Reader,03_Intermediate/094_environment_variable_reader
+L03-P095,Intermediate,CLI App with Arguments,03_Intermediate/095_cli_app_with_arguments
+L03-P096,Intermediate,Intermediate Practice Project 096,03_Intermediate/096_intermediate_practice_project_096
+L03-P097,Intermediate,Intermediate Practice Project 097,03_Intermediate/097_intermediate_practice_project_097
+L03-P098,Intermediate,Intermediate Practice Project 098,03_Intermediate/098_intermediate_practice_project_098
+L03-P099,Intermediate,Intermediate Practice Project 099,03_Intermediate/099_intermediate_practice_project_099
+L03-P100,Intermediate,Intermediate Practice Project 100,03_Intermediate/100_intermediate_practice_project_100
+L04-P001,Upper Intermediate,REST API with SQLite,04_Upper_Intermediate/001_rest_api_with_sqlite
+L04-P002,Upper Intermediate,Authentication Demo with Hashed Passwords,04_Upper_Intermediate/002_authentication_demo_with_hashed_passwords
+L04-P003,Upper Intermediate,Role Based Access Demo,04_Upper_Intermediate/003_role_based_access_demo
+L04-P004,Upper Intermediate,Flask Blog Platform,04_Upper_Intermediate/004_flask_blog_platform
+L04-P005,Upper Intermediate,Flask Portfolio CMS,04_Upper_Intermediate/005_flask_portfolio_cms
+L04-P006,Upper Intermediate,FastAPI CRUD Service,04_Upper_Intermediate/006_fastapi_crud_service
+L04-P007,Upper Intermediate,FastAPI JWT Learning Demo,04_Upper_Intermediate/007_fastapi_jwt_learning_demo
+L04-P008,Upper Intermediate,FastAPI File Upload,04_Upper_Intermediate/008_fastapi_file_upload
+L04-P009,Upper Intermediate,FastAPI Background Tasks,04_Upper_Intermediate/009_fastapi_background_tasks
+L04-P010,Upper Intermediate,FastAPI WebSocket Chat,04_Upper_Intermediate/010_fastapi_websocket_chat
+L04-P011,Upper Intermediate,Django Blog Starter,04_Upper_Intermediate/011_django_blog_starter
+L04-P012,Upper Intermediate,Django Library Portal,04_Upper_Intermediate/012_django_library_portal
+L04-P013,Upper Intermediate,Django Student Portal,04_Upper_Intermediate/013_django_student_portal
+L04-P014,Upper Intermediate,Django Inventory Portal,04_Upper_Intermediate/014_django_inventory_portal
+L04-P015,Upper Intermediate,Django REST API Starter,04_Upper_Intermediate/015_django_rest_api_starter
+L04-P016,Upper Intermediate,WebSocket Live Dashboard,04_Upper_Intermediate/016_websocket_live_dashboard
+L04-P017,Upper Intermediate,Local Multiplayer Quiz Server,04_Upper_Intermediate/017_local_multiplayer_quiz_server
+L04-P018,Upper Intermediate,Chat Room with Rooms,04_Upper_Intermediate/018_chat_room_with_rooms
+L04-P019,Upper Intermediate,Collaborative Notes Prototype,04_Upper_Intermediate/019_collaborative_notes_prototype
+L04-P020,Upper Intermediate,Live Polling App,04_Upper_Intermediate/020_live_polling_app
+L04-P021,Upper Intermediate,Web Crawler with Politeness,04_Upper_Intermediate/021_web_crawler_with_politeness
+L04-P022,Upper Intermediate,Robots.txt Reader,04_Upper_Intermediate/022_robots_txt_reader
+L04-P023,Upper Intermediate,Sitemap Analyzer,04_Upper_Intermediate/023_sitemap_analyzer
+L04-P024,Upper Intermediate,Website Change Monitor,04_Upper_Intermediate/024_website_change_monitor
+L04-P025,Upper Intermediate,Price History Tracker Demo,04_Upper_Intermediate/025_price_history_tracker_demo
+L04-P026,Upper Intermediate,Data Cleaning Pipeline,04_Upper_Intermediate/026_data_cleaning_pipeline
+L04-P027,Upper Intermediate,Pandas Sales Analysis,04_Upper_Intermediate/027_pandas_sales_analysis
+L04-P028,Upper Intermediate,Pandas Student Analysis,04_Upper_Intermediate/028_pandas_student_analysis
+L04-P029,Upper Intermediate,Pandas Weather Analysis,04_Upper_Intermediate/029_pandas_weather_analysis
+L04-P030,Upper Intermediate,Pandas Survey Analysis,04_Upper_Intermediate/030_pandas_survey_analysis
+L04-P031,Upper Intermediate,NumPy Matrix Explorer,04_Upper_Intermediate/031_numpy_matrix_explorer
+L04-P032,Upper Intermediate,Statistics Distribution Explorer,04_Upper_Intermediate/032_statistics_distribution_explorer
+L04-P033,Upper Intermediate,Monte Carlo Pi Estimator,04_Upper_Intermediate/033_monte_carlo_pi_estimator
+L04-P034,Upper Intermediate,Queueing Simulation,04_Upper_Intermediate/034_queueing_simulation
+L04-P035,Upper Intermediate,Traffic Flow Simulation,04_Upper_Intermediate/035_traffic_flow_simulation
+L04-P036,Upper Intermediate,Linear Regression from Scratch,04_Upper_Intermediate/036_linear_regression_from_scratch
+L04-P037,Upper Intermediate,K Nearest Neighbors from Scratch,04_Upper_Intermediate/037_k_nearest_neighbors_from_scratch
+L04-P038,Upper Intermediate,Decision Tree from Scratch,04_Upper_Intermediate/038_decision_tree_from_scratch
+L04-P039,Upper Intermediate,Naive Bayes Text Classifier,04_Upper_Intermediate/039_naive_bayes_text_classifier
+L04-P040,Upper Intermediate,K Means Clustering from Scratch,04_Upper_Intermediate/040_k_means_clustering_from_scratch
+L04-P041,Upper Intermediate,Spam Classifier Dataset Demo,04_Upper_Intermediate/041_spam_classifier_dataset_demo
+L04-P042,Upper Intermediate,Sentiment Analysis Starter,04_Upper_Intermediate/042_sentiment_analysis_starter
+L04-P043,Upper Intermediate,Text Summarizer Extractive,04_Upper_Intermediate/043_text_summarizer_extractive
+L04-P044,Upper Intermediate,Document Similarity Search,04_Upper_Intermediate/044_document_similarity_search
+L04-P045,Upper Intermediate,Keyword Search Engine,04_Upper_Intermediate/045_keyword_search_engine
+L04-P046,Upper Intermediate,Recommendation Engine Basic,04_Upper_Intermediate/046_recommendation_engine_basic
+L04-P047,Upper Intermediate,Movie Recommendation Prototype,04_Upper_Intermediate/047_movie_recommendation_prototype
+L04-P048,Upper Intermediate,Book Recommendation Prototype,04_Upper_Intermediate/048_book_recommendation_prototype
+L04-P049,Upper Intermediate,Product Recommendation Prototype,04_Upper_Intermediate/049_product_recommendation_prototype
+L04-P050,Upper Intermediate,Content Tag Recommender,04_Upper_Intermediate/050_content_tag_recommender
+L04-P051,Upper Intermediate,Image Classifier Starter,04_Upper_Intermediate/051_image_classifier_starter
+L04-P052,Upper Intermediate,Digit Recognition Starter,04_Upper_Intermediate/052_digit_recognition_starter
+L04-P053,Upper Intermediate,Object Detection Dataset Organizer,04_Upper_Intermediate/053_object_detection_dataset_organizer
+L04-P054,Upper Intermediate,Image Augmentation Lab,04_Upper_Intermediate/054_image_augmentation_lab
+L04-P055,Upper Intermediate,OCR Document Organizer,04_Upper_Intermediate/055_ocr_document_organizer
+L04-P056,Upper Intermediate,Speech to Text Workflow Demo,04_Upper_Intermediate/056_speech_to_text_workflow_demo
+L04-P057,Upper Intermediate,Text to Speech Reader,04_Upper_Intermediate/057_text_to_speech_reader
+L04-P058,Upper Intermediate,Audio Waveform Analyzer,04_Upper_Intermediate/058_audio_waveform_analyzer
+L04-P059,Upper Intermediate,Music Genre Dataset Explorer,04_Upper_Intermediate/059_music_genre_dataset_explorer
+L04-P060,Upper Intermediate,Sound Event Classifier Starter,04_Upper_Intermediate/060_sound_event_classifier_starter
+L04-P061,Upper Intermediate,Computer Vision Edge Detector,04_Upper_Intermediate/061_computer_vision_edge_detector
+L04-P062,Upper Intermediate,Color Object Tracker,04_Upper_Intermediate/062_color_object_tracker
+L04-P063,Upper Intermediate,Face Landmark Demo,04_Upper_Intermediate/063_face_landmark_demo
+L04-P064,Upper Intermediate,Image Similarity Finder,04_Upper_Intermediate/064_image_similarity_finder
+L04-P065,Upper Intermediate,Video Frame Sampler,04_Upper_Intermediate/065_video_frame_sampler
+L04-P066,Upper Intermediate,Encryption at Rest Demo,04_Upper_Intermediate/066_encryption_at_rest_demo
+L04-P067,Upper Intermediate,File Integrity Monitor,04_Upper_Intermediate/067_file_integrity_monitor
+L04-P068,Upper Intermediate,Secure Password Vault Local,04_Upper_Intermediate/068_secure_password_vault_local
+L04-P069,Upper Intermediate,Audit Log Analyzer,04_Upper_Intermediate/069_audit_log_analyzer
+L04-P070,Upper Intermediate,Security Event Dashboard,04_Upper_Intermediate/070_security_event_dashboard
+L04-P071,Upper Intermediate,Network Packet Metadata Reader,04_Upper_Intermediate/071_network_packet_metadata_reader
+L04-P072,Upper Intermediate,DNS Lookup Utility,04_Upper_Intermediate/072_dns_lookup_utility
+L04-P073,Upper Intermediate,HTTP Header Inspector,04_Upper_Intermediate/073_http_header_inspector
+L04-P074,Upper Intermediate,TLS Certificate Expiry Checker,04_Upper_Intermediate/074_tls_certificate_expiry_checker
+L04-P075,Upper Intermediate,Firewall Rule Documentation Tool,04_Upper_Intermediate/075_firewall_rule_documentation_tool
+L04-P076,Upper Intermediate,Backup Version Manager,04_Upper_Intermediate/076_backup_version_manager
+L04-P077,Upper Intermediate,Incremental Backup Prototype,04_Upper_Intermediate/077_incremental_backup_prototype
+L04-P078,Upper Intermediate,File Deduplication Tool,04_Upper_Intermediate/078_file_deduplication_tool
+L04-P079,Upper Intermediate,Archive Integrity Checker,04_Upper_Intermediate/079_archive_integrity_checker
+L04-P080,Upper Intermediate,Local Secret Scanner,04_Upper_Intermediate/080_local_secret_scanner
+L04-P081,Upper Intermediate,Plugin Architecture Demo,04_Upper_Intermediate/081_plugin_architecture_demo
+L04-P082,Upper Intermediate,Event Driven Task System,04_Upper_Intermediate/082_event_driven_task_system
+L04-P083,Upper Intermediate,Dependency Injection Practice,04_Upper_Intermediate/083_dependency_injection_practice
+L04-P084,Upper Intermediate,Design Patterns Showcase,04_Upper_Intermediate/084_design_patterns_showcase
+L04-P085,Upper Intermediate,Clean Architecture CLI,04_Upper_Intermediate/085_clean_architecture_cli
+L04-P086,Upper Intermediate,Property Based Testing Starter,04_Upper_Intermediate/086_property_based_testing_starter
+L04-P087,Upper Intermediate,Mock API Test Suite,04_Upper_Intermediate/087_mock_api_test_suite
+L04-P088,Upper Intermediate,Performance Benchmark Lab,04_Upper_Intermediate/088_performance_benchmark_lab
+L04-P089,Upper Intermediate,Memory Profiling Demo,04_Upper_Intermediate/089_memory_profiling_demo
+L04-P090,Upper Intermediate,CI Test Workflow Starter,04_Upper_Intermediate/090_ci_test_workflow_starter
+L04-P091,Upper Intermediate,Upper Intermediate Practice Project 091,04_Upper_Intermediate/091_upper_intermediate_practice_project_091
+L04-P092,Upper Intermediate,Upper Intermediate Practice Project 092,04_Upper_Intermediate/092_upper_intermediate_practice_project_092
+L04-P093,Upper Intermediate,Upper Intermediate Practice Project 093,04_Upper_Intermediate/093_upper_intermediate_practice_project_093
+L04-P094,Upper Intermediate,Upper Intermediate Practice Project 094,04_Upper_Intermediate/094_upper_intermediate_practice_project_094
+L04-P095,Upper Intermediate,Upper Intermediate Practice Project 095,04_Upper_Intermediate/095_upper_intermediate_practice_project_095
+L04-P096,Upper Intermediate,Upper Intermediate Practice Project 096,04_Upper_Intermediate/096_upper_intermediate_practice_project_096
+L04-P097,Upper Intermediate,Upper Intermediate Practice Project 097,04_Upper_Intermediate/097_upper_intermediate_practice_project_097
+L04-P098,Upper Intermediate,Upper Intermediate Practice Project 098,04_Upper_Intermediate/098_upper_intermediate_practice_project_098
+L04-P099,Upper Intermediate,Upper Intermediate Practice Project 099,04_Upper_Intermediate/099_upper_intermediate_practice_project_099
+L04-P100,Upper Intermediate,Upper Intermediate Practice Project 100,04_Upper_Intermediate/100_upper_intermediate_practice_project_100
+L05-P001,Advanced,Async Web Crawler,05_Advanced/001_async_web_crawler
+L05-P002,Advanced,Distributed Task Queue Prototype,05_Advanced/002_distributed_task_queue_prototype
+L05-P003,Advanced,Worker Pool with Redis,05_Advanced/003_worker_pool_with_redis
+L05-P004,Advanced,Event Streaming Simulator,05_Advanced/004_event_streaming_simulator
+L05-P005,Advanced,Microservice Order System,05_Advanced/005_microservice_order_system
+L05-P006,Advanced,API Gateway Prototype,05_Advanced/006_api_gateway_prototype
+L05-P007,Advanced,Service Discovery Simulator,05_Advanced/007_service_discovery_simulator
+L05-P008,Advanced,Circuit Breaker Library,05_Advanced/008_circuit_breaker_library
+L05-P009,Advanced,Rate Limiting Middleware,05_Advanced/009_rate_limiting_middleware
+L05-P010,Advanced,Idempotency Key Service,05_Advanced/010_idempotency_key_service
+L05-P011,Advanced,OAuth Learning Client,05_Advanced/011_oauth_learning_client
+L05-P012,Advanced,OpenID Connect Flow Explainer,05_Advanced/012_openid_connect_flow_explainer
+L05-P013,Advanced,Secure Session Manager,05_Advanced/013_secure_session_manager
+L05-P014,Advanced,Multi Tenant API Starter,05_Advanced/014_multi_tenant_api_starter
+L05-P015,Advanced,Audit Ready Admin API,05_Advanced/015_audit_ready_admin_api
+L05-P016,Advanced,PostgreSQL Data Layer,05_Advanced/016_postgresql_data_layer
+L05-P017,Advanced,Database Migration Tool,05_Advanced/017_database_migration_tool
+L05-P018,Advanced,Database Connection Pool Demo,05_Advanced/018_database_connection_pool_demo
+L05-P019,Advanced,Query Performance Analyzer,05_Advanced/019_query_performance_analyzer
+L05-P020,Advanced,Read Write Repository Pattern,05_Advanced/020_read_write_repository_pattern
+L05-P021,Advanced,Search Index Builder,05_Advanced/021_search_index_builder
+L05-P022,Advanced,Full Text Search Service,05_Advanced/022_full_text_search_service
+L05-P023,Advanced,Vector Search Prototype,05_Advanced/023_vector_search_prototype
+L05-P024,Advanced,Document Ingestion Pipeline,05_Advanced/024_document_ingestion_pipeline
+L05-P025,Advanced,RAG Knowledge Base Starter,05_Advanced/025_rag_knowledge_base_starter
+L05-P026,Advanced,Embedding Evaluation Harness,05_Advanced/026_embedding_evaluation_harness
+L05-P027,Advanced,Prompt Version Manager,05_Advanced/027_prompt_version_manager
+L05-P028,Advanced,LLM Tool Router Mock,05_Advanced/028_llm_tool_router_mock
+L05-P029,Advanced,AI Support Assistant Prototype,05_Advanced/029_ai_support_assistant_prototype
+L05-P030,Advanced,AI Study Tutor Prototype,05_Advanced/030_ai_study_tutor_prototype
+L05-P031,Advanced,Time Series Forecasting Lab,05_Advanced/031_time_series_forecasting_lab
+L05-P032,Advanced,Anomaly Detection Pipeline,05_Advanced/032_anomaly_detection_pipeline
+L05-P033,Advanced,Fraud Detection Dataset Lab,05_Advanced/033_fraud_detection_dataset_lab
+L05-P034,Advanced,Churn Prediction Pipeline,05_Advanced/034_churn_prediction_pipeline
+L05-P035,Advanced,Model Evaluation Dashboard,05_Advanced/035_model_evaluation_dashboard
+L05-P036,Advanced,Feature Store Prototype,05_Advanced/036_feature_store_prototype
+L05-P037,Advanced,ML Experiment Tracker,05_Advanced/037_ml_experiment_tracker
+L05-P038,Advanced,Model Registry Lite,05_Advanced/038_model_registry_lite
+L05-P039,Advanced,Batch Inference Pipeline,05_Advanced/039_batch_inference_pipeline
+L05-P040,Advanced,Model Monitoring Metrics,05_Advanced/040_model_monitoring_metrics
+L05-P041,Advanced,Reinforcement Learning Grid World,05_Advanced/041_reinforcement_learning_grid_world
+L05-P042,Advanced,Genetic Algorithm Optimizer,05_Advanced/042_genetic_algorithm_optimizer
+L05-P043,Advanced,Ant Colony Path Planner,05_Advanced/043_ant_colony_path_planner
+L05-P044,Advanced,Constraint Solver,05_Advanced/044_constraint_solver
+L05-P045,Advanced,Scheduling Optimizer,05_Advanced/045_scheduling_optimizer
+L05-P046,Advanced,Compiler Lexer,05_Advanced/046_compiler_lexer
+L05-P047,Advanced,Recursive Descent Parser,05_Advanced/047_recursive_descent_parser
+L05-P048,Advanced,Expression Interpreter,05_Advanced/048_expression_interpreter
+L05-P049,Advanced,Bytecode VM Starter,05_Advanced/049_bytecode_vm_starter
+L05-P050,Advanced,Mini Programming Language,05_Advanced/050_mini_programming_language
+L05-P051,Advanced,Static Code Analyzer,05_Advanced/051_static_code_analyzer
+L05-P052,Advanced,Python Dependency Graph,05_Advanced/052_python_dependency_graph
+L05-P053,Advanced,Import Cycle Detector,05_Advanced/053_import_cycle_detector
+L05-P054,Advanced,AST Refactoring Assistant,05_Advanced/054_ast_refactoring_assistant
+L05-P055,Advanced,Code Complexity Reporter,05_Advanced/055_code_complexity_reporter
+L05-P056,Advanced,Linux Log Analytics,05_Advanced/056_linux_log_analytics
+L05-P057,Advanced,Container Health Monitor,05_Advanced/057_container_health_monitor
+L05-P058,Advanced,Docker Compose Lab,05_Advanced/058_docker_compose_lab
+L05-P059,Advanced,Kubernetes Manifest Validator,05_Advanced/059_kubernetes_manifest_validator
+L05-P060,Advanced,Infrastructure Config Linter,05_Advanced/060_infrastructure_config_linter
+L05-P061,Advanced,Network Topology Visualizer,05_Advanced/061_network_topology_visualizer
+L05-P062,Advanced,Subnet Calculator Pro,05_Advanced/062_subnet_calculator_pro
+L05-P063,Advanced,Routing Table Analyzer,05_Advanced/063_routing_table_analyzer
+L05-P064,Advanced,Packet Capture Metadata Analyzer,05_Advanced/064_packet_capture_metadata_analyzer
+L05-P065,Advanced,Network Service Inventory,05_Advanced/065_network_service_inventory
+L05-P066,Advanced,IoT Sensor Simulator,05_Advanced/066_iot_sensor_simulator
+L05-P067,Advanced,MQTT Publisher Subscriber Lab,05_Advanced/067_mqtt_publisher_subscriber_lab
+L05-P068,Advanced,Smart Room Simulator,05_Advanced/068_smart_room_simulator
+L05-P069,Advanced,Device Telemetry Pipeline,05_Advanced/069_device_telemetry_pipeline
+L05-P070,Advanced,Edge Gateway Prototype,05_Advanced/070_edge_gateway_prototype
+L05-P071,Advanced,Embedded Serial Data Parser,05_Advanced/071_embedded_serial_data_parser
+L05-P072,Advanced,Microcontroller Telemetry Dashboard,05_Advanced/072_microcontroller_telemetry_dashboard
+L05-P073,Advanced,CAN Bus Log Analyzer,05_Advanced/073_can_bus_log_analyzer
+L05-P074,Advanced,Firmware Version Inventory,05_Advanced/074_firmware_version_inventory
+L05-P075,Advanced,Binary File Inspector,05_Advanced/075_binary_file_inspector
+L05-P076,Advanced,Digital Forensics Timeline Builder,05_Advanced/076_digital_forensics_timeline_builder
+L05-P077,Advanced,File Metadata Forensics,05_Advanced/077_file_metadata_forensics
+L05-P078,Advanced,YARA Rule Learning Lab,05_Advanced/078_yara_rule_learning_lab
+L05-P079,Advanced,Incident Response Case Tracker,05_Advanced/079_incident_response_case_tracker
+L05-P080,Advanced,Threat Intelligence Feed Normalizer,05_Advanced/080_threat_intelligence_feed_normalizer
+L05-P081,Advanced,Secure Code Review Checklist App,05_Advanced/081_secure_code_review_checklist_app
+L05-P082,Advanced,SBOM Generator Starter,05_Advanced/082_sbom_generator_starter
+L05-P083,Advanced,Dependency Vulnerability Report,05_Advanced/083_dependency_vulnerability_report
+L05-P084,Advanced,Secrets Rotation Planner,05_Advanced/084_secrets_rotation_planner
+L05-P085,Advanced,Security Posture Dashboard,05_Advanced/085_security_posture_dashboard
+L05-P086,Advanced,Scientific Data Pipeline,05_Advanced/086_scientific_data_pipeline
+L05-P087,Advanced,Satellite Dataset Explorer,05_Advanced/087_satellite_dataset_explorer
+L05-P088,Advanced,Orbital Data Visualizer,05_Advanced/088_orbital_data_visualizer
+L05-P089,Advanced,Combustion Experiment Analyzer,05_Advanced/089_combustion_experiment_analyzer
+L05-P090,Advanced,Research Reproducibility Toolkit,05_Advanced/090_research_reproducibility_toolkit
+L05-P091,Advanced,Geospatial Data Explorer,05_Advanced/091_geospatial_data_explorer
+L05-P092,Advanced,Route Optimization GIS Demo,05_Advanced/092_route_optimization_gis_demo
+L05-P093,Advanced,Climate Data Dashboard,05_Advanced/093_climate_data_dashboard
+L05-P094,Advanced,Energy Usage Forecast,05_Advanced/094_energy_usage_forecast
+L05-P095,Advanced,Solar Production Analyzer,05_Advanced/095_solar_production_analyzer
+L05-P096,Advanced,Portfolio Performance Simulator,05_Advanced/096_portfolio_performance_simulator
+L05-P097,Advanced,Personal Finance Analytics,05_Advanced/097_personal_finance_analytics
+L05-P098,Advanced,Invoice Reconciliation Engine,05_Advanced/098_invoice_reconciliation_engine
+L05-P099,Advanced,Small Business ERP Prototype,05_Advanced/099_small_business_erp_prototype
+L05-P100,Advanced,Booking Management Backend,05_Advanced/100_booking_management_backend
+L06-P001,Expert,High Performance Log Ingestor,06_Expert/001_high_performance_log_ingestor
+L06-P002,Expert,Async Database Benchmark,06_Expert/002_async_database_benchmark
+L06-P003,Expert,Custom Caching Layer,06_Expert/003_custom_caching_layer
+L06-P004,Expert,Distributed Lock Simulator,06_Expert/004_distributed_lock_simulator
+L06-P005,Expert,Consensus Algorithm Visualizer,06_Expert/005_consensus_algorithm_visualizer
+L06-P006,Expert,Raft Consensus Learning Simulator,06_Expert/006_raft_consensus_learning_simulator
+L06-P007,Expert,Message Broker Prototype,06_Expert/007_message_broker_prototype
+L06-P008,Expert,Workflow Orchestration Engine,06_Expert/008_workflow_orchestration_engine
+L06-P009,Expert,Transactional Outbox Demo,06_Expert/009_transactional_outbox_demo
+L06-P010,Expert,Saga Pattern Simulator,06_Expert/010_saga_pattern_simulator
+L06-P011,Expert,Multi Region Data Sync Simulator,06_Expert/011_multi_region_data_sync_simulator
+L06-P012,Expert,Event Sourcing Framework,06_Expert/012_event_sourcing_framework
+L06-P013,Expert,CQRS Sample Service,06_Expert/013_cqrs_sample_service
+L06-P014,Expert,GraphQL API Service,06_Expert/014_graphql_api_service
+L06-P015,Expert,gRPC Service Starter,06_Expert/015_grpc_service_starter
+L06-P016,Expert,WebRTC Signaling Server,06_Expert/016_webrtc_signaling_server
+L06-P017,Expert,Realtime Collaboration Backend,06_Expert/017_realtime_collaboration_backend
+L06-P018,Expert,Presence Service Prototype,06_Expert/018_presence_service_prototype
+L06-P019,Expert,Notification Fanout Service,06_Expert/019_notification_fanout_service
+L06-P020,Expert,Multi Channel Messaging Router,06_Expert/020_multi_channel_messaging_router
+L06-P021,Expert,Compiler Type Checker,06_Expert/021_compiler_type_checker
+L06-P022,Expert,LLVM IR Exploration Tool,06_Expert/022_llvm_ir_exploration_tool
+L06-P023,Expert,Python Bytecode Explorer,06_Expert/023_python_bytecode_explorer
+L06-P024,Expert,JIT Compilation Experiment,06_Expert/024_jit_compilation_experiment
+L06-P025,Expert,Static Taint Analysis Starter,06_Expert/025_static_taint_analysis_starter
+L06-P026,Expert,Symbolic Execution Toy Engine,06_Expert/026_symbolic_execution_toy_engine
+L06-P027,Expert,Fuzz Testing Harness,06_Expert/027_fuzz_testing_harness
+L06-P028,Expert,Coverage Guided Fuzzing Lab,06_Expert/028_coverage_guided_fuzzing_lab
+L06-P029,Expert,Mutation Testing Framework,06_Expert/029_mutation_testing_framework
+L06-P030,Expert,Differential Testing Tool,06_Expert/030_differential_testing_tool
+L06-P031,Expert,Kernel Metrics Collector,06_Expert/031_kernel_metrics_collector
+L06-P032,Expert,Linux eBPF Learning Dashboard,06_Expert/032_linux_ebpf_learning_dashboard
+L06-P033,Expert,System Call Trace Analyzer,06_Expert/033_system_call_trace_analyzer
+L06-P034,Expert,Memory Allocator Simulator,06_Expert/034_memory_allocator_simulator
+L06-P035,Expert,Filesystem Simulator,06_Expert/035_filesystem_simulator
+L06-P036,Expert,Container Runtime Concepts Lab,06_Expert/036_container_runtime_concepts_lab
+L06-P037,Expert,Process Sandbox Simulator,06_Expert/037_process_sandbox_simulator
+L06-P038,Expert,Secure Build Pipeline,06_Expert/038_secure_build_pipeline
+L06-P039,Expert,Software Supply Chain Dashboard,06_Expert/039_software_supply_chain_dashboard
+L06-P040,Expert,Reproducible Build Checker,06_Expert/040_reproducible_build_checker
+L06-P041,Expert,Zero Trust Access Policy Simulator,06_Expert/041_zero_trust_access_policy_simulator
+L06-P042,Expert,Network Intrusion Detection Lab,06_Expert/042_network_intrusion_detection_lab
+L06-P043,Expert,DNS Tunneling Detection Dataset Lab,06_Expert/043_dns_tunneling_detection_dataset_lab
+L06-P044,Expert,Malware Behavior Dataset Analyzer,06_Expert/044_malware_behavior_dataset_analyzer
+L06-P045,Expert,Threat Hunting Query Workbench,06_Expert/045_threat_hunting_query_workbench
+L06-P046,Expert,IoT Device Identity Service,06_Expert/046_iot_device_identity_service
+L06-P047,Expert,Secure OTA Update Simulator,06_Expert/047_secure_ota_update_simulator
+L06-P048,Expert,Firmware SBOM Pipeline,06_Expert/048_firmware_sbom_pipeline
+L06-P049,Expert,Embedded Protocol Fuzzer Lab,06_Expert/049_embedded_protocol_fuzzer_lab
+L06-P050,Expert,Industrial Telemetry Historian,06_Expert/050_industrial_telemetry_historian
+L06-P051,Expert,Robotics Kinematics Calculator,06_Expert/051_robotics_kinematics_calculator
+L06-P052,Expert,Robot Path Planning Simulator,06_Expert/052_robot_path_planning_simulator
+L06-P053,Expert,SLAM Dataset Explorer,06_Expert/053_slam_dataset_explorer
+L06-P054,Expert,ROS 2 Data Bridge Starter,06_Expert/054_ros_2_data_bridge_starter
+L06-P055,Expert,Digital Twin Sensor Platform,06_Expert/055_digital_twin_sensor_platform
+L06-P056,Expert,Computer Vision Tracking Benchmark,06_Expert/056_computer_vision_tracking_benchmark
+L06-P057,Expert,Multi Object Tracking Starter,06_Expert/057_multi_object_tracking_starter
+L06-P058,Expert,3D Point Cloud Analyzer,06_Expert/058_3d_point_cloud_analyzer
+L06-P059,Expert,Neural Network from Scratch,06_Expert/059_neural_network_from_scratch
+L06-P060,Expert,Transformer Attention Visualizer,06_Expert/060_transformer_attention_visualizer
+L06-P061,Expert,Fine Tuning Experiment Manager,06_Expert/061_fine_tuning_experiment_manager
+L06-P062,Expert,Multimodal Dataset Pipeline,06_Expert/062_multimodal_dataset_pipeline
+L06-P063,Expert,Model Quantization Benchmark,06_Expert/063_model_quantization_benchmark
+L06-P064,Expert,Edge AI Inference Benchmark,06_Expert/064_edge_ai_inference_benchmark
+L06-P065,Expert,Federated Learning Simulator,06_Expert/065_federated_learning_simulator
+L06-P066,Expert,Scientific Workflow Engine,06_Expert/066_scientific_workflow_engine
+L06-P067,Expert,Parallel Numerical Solver,06_Expert/067_parallel_numerical_solver
+L06-P068,Expert,GPU Compute Exploration,06_Expert/068_gpu_compute_exploration
+L06-P069,Expert,Climate Simulation Postprocessor,06_Expert/069_climate_simulation_postprocessor
+L06-P070,Expert,Astronomy Image Pipeline,06_Expert/070_astronomy_image_pipeline
+L06-P071,Expert,Geospatial Tile Server,06_Expert/071_geospatial_tile_server
+L06-P072,Expert,Raster Processing Pipeline,06_Expert/072_raster_processing_pipeline
+L06-P073,Expert,Spatial Network Analysis,06_Expert/073_spatial_network_analysis
+L06-P074,Expert,Disaster Mapping Dashboard,06_Expert/074_disaster_mapping_dashboard
+L06-P075,Expert,Remote Sensing Classification,06_Expert/075_remote_sensing_classification
+L06-P076,Expert,Payment Ledger Engine,06_Expert/076_payment_ledger_engine
+L06-P077,Expert,Double Entry Accounting Core,06_Expert/077_double_entry_accounting_core
+L06-P078,Expert,Booking Marketplace Engine,06_Expert/078_booking_marketplace_engine
+L06-P079,Expert,Inventory Reservation Service,06_Expert/079_inventory_reservation_service
+L06-P080,Expert,Subscription Billing Simulator,06_Expert/080_subscription_billing_simulator
+L06-P081,Expert,Fraud Rules Engine,06_Expert/081_fraud_rules_engine
+L06-P082,Expert,Reconciliation Automation,06_Expert/082_reconciliation_automation
+L06-P083,Expert,Privacy Request Workflow,06_Expert/083_privacy_request_workflow
+L06-P084,Expert,Data Retention Automation,06_Expert/084_data_retention_automation
+L06-P085,Expert,Compliance Evidence Collector,06_Expert/085_compliance_evidence_collector
+L06-P086,Expert,Observability Platform Lite,06_Expert/086_observability_platform_lite
+L06-P087,Expert,Metrics Aggregation Service,06_Expert/087_metrics_aggregation_service
+L06-P088,Expert,Trace Context Propagation Lab,06_Expert/088_trace_context_propagation_lab
+L06-P089,Expert,Alert Correlation Engine,06_Expert/089_alert_correlation_engine
+L06-P090,Expert,SLO Error Budget Tracker,06_Expert/090_slo_error_budget_tracker
+L06-P091,Expert,Chaos Engineering Simulator,06_Expert/091_chaos_engineering_simulator
+L06-P092,Expert,Load Test Scenario Generator,06_Expert/092_load_test_scenario_generator
+L06-P093,Expert,Capacity Planning Model,06_Expert/093_capacity_planning_model
+L06-P094,Expert,Resilience Test Harness,06_Expert/094_resilience_test_harness
+L06-P095,Expert,Production Readiness Evaluator,06_Expert/095_production_readiness_evaluator
+L06-P096,Expert,Expert Practice Project 096,06_Expert/096_expert_practice_project_096
+L06-P097,Expert,Expert Practice Project 097,06_Expert/097_expert_practice_project_097
+L06-P098,Expert,Expert Practice Project 098,06_Expert/098_expert_practice_project_098
+L06-P099,Expert,Expert Practice Project 099,06_Expert/099_expert_practice_project_099
+L06-P100,Expert,Expert Practice Project 100,06_Expert/100_expert_practice_project_100
+L07-P001,Cybersecurity,Password Policy Auditor,07_Projects_for_Cybersecurity/001_password_policy_auditor
+L07-P002,Cybersecurity,Password Hash Learning Lab,07_Projects_for_Cybersecurity/002_password_hash_learning_lab
+L07-P003,Cybersecurity,File Hash Checker,07_Projects_for_Cybersecurity/003_file_hash_checker
+L07-P004,Cybersecurity,File Integrity Baseline,07_Projects_for_Cybersecurity/004_file_integrity_baseline
+L07-P005,Cybersecurity,Safe Log Redactor,07_Projects_for_Cybersecurity/005_safe_log_redactor
+L07-P006,Cybersecurity,Phishing Awareness Quiz,07_Projects_for_Cybersecurity/006_phishing_awareness_quiz
+L07-P007,Cybersecurity,Email Header Learning Parser,07_Projects_for_Cybersecurity/007_email_header_learning_parser
+L07-P008,Cybersecurity,URL Reputation Dataset Viewer,07_Projects_for_Cybersecurity/008_url_reputation_dataset_viewer
+L07-P009,Cybersecurity,Domain Age Research Organizer,07_Projects_for_Cybersecurity/009_domain_age_research_organizer
+L07-P010,Cybersecurity,Certificate Expiry Monitor,07_Projects_for_Cybersecurity/010_certificate_expiry_monitor
+L07-P011,Cybersecurity,Security Checklist Generator,07_Projects_for_Cybersecurity/011_security_checklist_generator
+L07-P012,Cybersecurity,Asset Inventory Tracker,07_Projects_for_Cybersecurity/012_asset_inventory_tracker
+L07-P013,Cybersecurity,Patch Status Dashboard,07_Projects_for_Cybersecurity/013_patch_status_dashboard
+L07-P014,Cybersecurity,CVE Feed Reader,07_Projects_for_Cybersecurity/014_cve_feed_reader
+L07-P015,Cybersecurity,CVE Severity Reporter,07_Projects_for_Cybersecurity/015_cve_severity_reporter
+L07-P016,Cybersecurity,SBOM Reader,07_Projects_for_Cybersecurity/016_sbom_reader
+L07-P017,Cybersecurity,Dependency License Checker,07_Projects_for_Cybersecurity/017_dependency_license_checker
+L07-P018,Cybersecurity,Local Secret Pattern Scanner,07_Projects_for_Cybersecurity/018_local_secret_pattern_scanner
+L07-P019,Cybersecurity,Secure Configuration Checklist,07_Projects_for_Cybersecurity/019_secure_configuration_checklist
+L07-P020,Cybersecurity,Security Training Tracker,07_Projects_for_Cybersecurity/020_security_training_tracker
+L07-P021,Cybersecurity,Authentication Log Analyzer,07_Projects_for_Cybersecurity/021_authentication_log_analyzer
+L07-P022,Cybersecurity,Failed Login Trend Reporter,07_Projects_for_Cybersecurity/022_failed_login_trend_reporter
+L07-P023,Cybersecurity,SSH Log Summary,07_Projects_for_Cybersecurity/023_ssh_log_summary
+L07-P024,Cybersecurity,Windows Event Log Organizer,07_Projects_for_Cybersecurity/024_windows_event_log_organizer
+L07-P025,Cybersecurity,Linux Auth Log Reporter,07_Projects_for_Cybersecurity/025_linux_auth_log_reporter
+L07-P026,Cybersecurity,Firewall Policy Documentation,07_Projects_for_Cybersecurity/026_firewall_policy_documentation
+L07-P027,Cybersecurity,Network Device Inventory,07_Projects_for_Cybersecurity/027_network_device_inventory
+L07-P028,Cybersecurity,Subnet and VLAN Planner,07_Projects_for_Cybersecurity/028_subnet_and_vlan_planner
+L07-P029,Cybersecurity,DNS Record Inventory,07_Projects_for_Cybersecurity/029_dns_record_inventory
+L07-P030,Cybersecurity,TLS Configuration Report,07_Projects_for_Cybersecurity/030_tls_configuration_report
+L07-P031,Cybersecurity,PCAP Metadata Summary,07_Projects_for_Cybersecurity/031_pcap_metadata_summary
+L07-P032,Cybersecurity,HTTP Access Log Analyzer,07_Projects_for_Cybersecurity/032_http_access_log_analyzer
+L07-P033,Cybersecurity,Web Server Log Dashboard,07_Projects_for_Cybersecurity/033_web_server_log_dashboard
+L07-P034,Cybersecurity,Suspicious User Agent Reporter,07_Projects_for_Cybersecurity/034_suspicious_user_agent_reporter
+L07-P035,Cybersecurity,Rate Limit Log Analyzer,07_Projects_for_Cybersecurity/035_rate_limit_log_analyzer
+L07-P036,Cybersecurity,Incident Timeline Notebook,07_Projects_for_Cybersecurity/036_incident_timeline_notebook
+L07-P037,Cybersecurity,IOC List Normalizer,07_Projects_for_Cybersecurity/037_ioc_list_normalizer
+L07-P038,Cybersecurity,Threat Feed Deduplicator,07_Projects_for_Cybersecurity/038_threat_feed_deduplicator
+L07-P039,Cybersecurity,MITRE ATT&CK Technique Notes,07_Projects_for_Cybersecurity/039_mitre_att_ck_technique_notes
+L07-P040,Cybersecurity,Security Case Management Lite,07_Projects_for_Cybersecurity/040_security_case_management_lite
+L07-P041,Cybersecurity,Backup Restore Verification Log,07_Projects_for_Cybersecurity/041_backup_restore_verification_log
+L07-P042,Cybersecurity,Ransomware Readiness Checklist,07_Projects_for_Cybersecurity/042_ransomware_readiness_checklist
+L07-P043,Cybersecurity,Data Classification Register,07_Projects_for_Cybersecurity/043_data_classification_register
+L07-P044,Cybersecurity,Privacy Data Map,07_Projects_for_Cybersecurity/044_privacy_data_map
+L07-P045,Cybersecurity,Access Review Tracker,07_Projects_for_Cybersecurity/045_access_review_tracker
+L07-P046,Cybersecurity,Secure File Transfer Demo,07_Projects_for_Cybersecurity/046_secure_file_transfer_demo
+L07-P047,Cybersecurity,Encrypted Notes Local,07_Projects_for_Cybersecurity/047_encrypted_notes_local
+L07-P048,Cybersecurity,TOTP Concept Demonstrator,07_Projects_for_Cybersecurity/048_totp_concept_demonstrator
+L07-P049,Cybersecurity,Session Timeout Tester,07_Projects_for_Cybersecurity/049_session_timeout_tester
+L07-P050,Cybersecurity,Input Validation Test Suite,07_Projects_for_Cybersecurity/050_input_validation_test_suite
+L07-P051,Cybersecurity,SQL Injection Prevention Demo,07_Projects_for_Cybersecurity/051_sql_injection_prevention_demo
+L07-P052,Cybersecurity,XSS Output Encoding Demo,07_Projects_for_Cybersecurity/052_xss_output_encoding_demo
+L07-P053,Cybersecurity,CSRF Token Learning Demo,07_Projects_for_Cybersecurity/053_csrf_token_learning_demo
+L07-P054,Cybersecurity,Path Traversal Prevention Demo,07_Projects_for_Cybersecurity/054_path_traversal_prevention_demo
+L07-P055,Cybersecurity,File Upload Validation Demo,07_Projects_for_Cybersecurity/055_file_upload_validation_demo
+L07-P056,Cybersecurity,API Authorization Test Harness,07_Projects_for_Cybersecurity/056_api_authorization_test_harness
+L07-P057,Cybersecurity,API Rate Limit Test Harness,07_Projects_for_Cybersecurity/057_api_rate_limit_test_harness
+L07-P058,Cybersecurity,JWT Claim Inspector Offline,07_Projects_for_Cybersecurity/058_jwt_claim_inspector_offline
+L07-P059,Cybersecurity,Cookie Security Inspector,07_Projects_for_Cybersecurity/059_cookie_security_inspector
+L07-P060,Cybersecurity,HTTP Security Header Reporter,07_Projects_for_Cybersecurity/060_http_security_header_reporter
+L07-P061,Cybersecurity,Threat Modeling Worksheet Tool,07_Projects_for_Cybersecurity/061_threat_modeling_worksheet_tool
+L07-P062,Cybersecurity,Attack Surface Asset Mapper,07_Projects_for_Cybersecurity/062_attack_surface_asset_mapper
+L07-P063,Cybersecurity,Risk Register Calculator,07_Projects_for_Cybersecurity/063_risk_register_calculator
+L07-P064,Cybersecurity,Security Control Gap Analyzer,07_Projects_for_Cybersecurity/064_security_control_gap_analyzer
+L07-P065,Cybersecurity,Security Awareness Scoreboard,07_Projects_for_Cybersecurity/065_security_awareness_scoreboard
+L07-P066,Cybersecurity,YARA Rule Documentation Tester,07_Projects_for_Cybersecurity/066_yara_rule_documentation_tester
+L07-P067,Cybersecurity,Sigma Rule Formatter,07_Projects_for_Cybersecurity/067_sigma_rule_formatter
+L07-P068,Cybersecurity,IOC Enrichment Mock Pipeline,07_Projects_for_Cybersecurity/068_ioc_enrichment_mock_pipeline
+L07-P069,Cybersecurity,Malware Sample Metadata Catalog,07_Projects_for_Cybersecurity/069_malware_sample_metadata_catalog
+L07-P070,Cybersecurity,Sandbox Report Organizer,07_Projects_for_Cybersecurity/070_sandbox_report_organizer
+L07-P071,Cybersecurity,Digital Evidence Chain of Custody,07_Projects_for_Cybersecurity/071_digital_evidence_chain_of_custody
+L07-P072,Cybersecurity,Forensic Hash Manifest,07_Projects_for_Cybersecurity/072_forensic_hash_manifest
+L07-P073,Cybersecurity,Timeline CSV Correlator,07_Projects_for_Cybersecurity/073_timeline_csv_correlator
+L07-P074,Cybersecurity,Browser Artifact Organizer,07_Projects_for_Cybersecurity/074_browser_artifact_organizer
+L07-P075,Cybersecurity,USB Device Audit Log,07_Projects_for_Cybersecurity/075_usb_device_audit_log
+L07-P076,Cybersecurity,Cloud IAM Policy Reader,07_Projects_for_Cybersecurity/076_cloud_iam_policy_reader
+L07-P077,Cybersecurity,Cloud Asset Inventory Mock,07_Projects_for_Cybersecurity/077_cloud_asset_inventory_mock
+L07-P078,Cybersecurity,Container Image Policy Checker,07_Projects_for_Cybersecurity/078_container_image_policy_checker
+L07-P079,Cybersecurity,Kubernetes RBAC Reviewer,07_Projects_for_Cybersecurity/079_kubernetes_rbac_reviewer
+L07-P080,Cybersecurity,IaC Security Checklist,07_Projects_for_Cybersecurity/080_iac_security_checklist
+L07-P081,Cybersecurity,IoT Device Security Inventory,07_Projects_for_Cybersecurity/081_iot_device_security_inventory
+L07-P082,Cybersecurity,MQTT Topic Access Review,07_Projects_for_Cybersecurity/082_mqtt_topic_access_review
+L07-P083,Cybersecurity,Firmware Metadata Extractor,07_Projects_for_Cybersecurity/083_firmware_metadata_extractor
+L07-P084,Cybersecurity,Firmware Version Comparison,07_Projects_for_Cybersecurity/084_firmware_version_comparison
+L07-P085,Cybersecurity,Device Certificate Inventory,07_Projects_for_Cybersecurity/085_device_certificate_inventory
+L07-P086,Cybersecurity,Secure SDLC Gate Checker,07_Projects_for_Cybersecurity/086_secure_sdlc_gate_checker
+L07-P087,Cybersecurity,Code Review Risk Labels,07_Projects_for_Cybersecurity/087_code_review_risk_labels
+L07-P088,Cybersecurity,Dependency Update Planner,07_Projects_for_Cybersecurity/088_dependency_update_planner
+L07-P089,Cybersecurity,Vulnerability SLA Tracker,07_Projects_for_Cybersecurity/089_vulnerability_sla_tracker
+L07-P090,Cybersecurity,Pen Test Finding Tracker,07_Projects_for_Cybersecurity/090_pen_test_finding_tracker
+L07-P091,Cybersecurity,Security Metrics Dashboard,07_Projects_for_Cybersecurity/091_security_metrics_dashboard
+L07-P092,Cybersecurity,Mean Time to Respond Calculator,07_Projects_for_Cybersecurity/092_mean_time_to_respond_calculator
+L07-P093,Cybersecurity,Incident Lessons Learned Archive,07_Projects_for_Cybersecurity/093_incident_lessons_learned_archive
+L07-P094,Cybersecurity,Tabletop Exercise Manager,07_Projects_for_Cybersecurity/094_tabletop_exercise_manager
+L07-P095,Cybersecurity,Security Portfolio Generator,07_Projects_for_Cybersecurity/095_security_portfolio_generator
+L07-P096,Cybersecurity,Cybersecurity Practice Project 096,07_Projects_for_Cybersecurity/096_cybersecurity_practice_project_096
+L07-P097,Cybersecurity,Cybersecurity Practice Project 097,07_Projects_for_Cybersecurity/097_cybersecurity_practice_project_097
+L07-P098,Cybersecurity,Cybersecurity Practice Project 098,07_Projects_for_Cybersecurity/098_cybersecurity_practice_project_098
+L07-P099,Cybersecurity,Cybersecurity Practice Project 099,07_Projects_for_Cybersecurity/099_cybersecurity_practice_project_099
+L07-P100,Cybersecurity,Cybersecurity Practice Project 100,07_Projects_for_Cybersecurity/100_cybersecurity_practice_project_100
+L08-P001,Data and AI,CSV Explorer,08_Data_AI/001_csv_explorer
+L08-P002,Data and AI,Data Quality Scorecard,08_Data_AI/002_data_quality_scorecard
+L08-P003,Data and AI,Missing Values Reporter,08_Data_AI/003_missing_values_reporter
+L08-P004,Data and AI,Outlier Detection Lab,08_Data_AI/004_outlier_detection_lab
+L08-P005,Data and AI,Data Type Profiler,08_Data_AI/005_data_type_profiler
+L08-P006,Data and AI,Exploratory Data Analysis Report,08_Data_AI/006_exploratory_data_analysis_report
+L08-P007,Data and AI,Correlation Matrix Explorer,08_Data_AI/007_correlation_matrix_explorer
+L08-P008,Data and AI,Time Series Decomposition,08_Data_AI/008_time_series_decomposition
+L08-P009,Data and AI,Forecast Accuracy Evaluator,08_Data_AI/009_forecast_accuracy_evaluator
+L08-P010,Data and AI,A B Test Analyzer,08_Data_AI/010_a_b_test_analyzer
+L08-P011,Data and AI,Customer Segmentation Lab,08_Data_AI/011_customer_segmentation_lab
+L08-P012,Data and AI,Retail Basket Analysis,08_Data_AI/012_retail_basket_analysis
+L08-P013,Data and AI,Sales Forecast Notebook,08_Data_AI/013_sales_forecast_notebook
+L08-P014,Data and AI,Demand Planning Prototype,08_Data_AI/014_demand_planning_prototype
+L08-P015,Data and AI,Customer Lifetime Value Lab,08_Data_AI/015_customer_lifetime_value_lab
+L08-P016,Data and AI,Text Tokenizer,08_Data_AI/016_text_tokenizer
+L08-P017,Data and AI,TF IDF Search,08_Data_AI/017_tf_idf_search
+L08-P018,Data and AI,Document Topic Explorer,08_Data_AI/018_document_topic_explorer
+L08-P019,Data and AI,Text Classification Workbench,08_Data_AI/019_text_classification_workbench
+L08-P020,Data and AI,Named Entity Dataset Viewer,08_Data_AI/020_named_entity_dataset_viewer
+L08-P021,Data and AI,Language Detection Dataset Lab,08_Data_AI/021_language_detection_dataset_lab
+L08-P022,Data and AI,Translation Memory Manager,08_Data_AI/022_translation_memory_manager
+L08-P023,Data and AI,Amharic Text Cleaning Toolkit,08_Data_AI/023_amharic_text_cleaning_toolkit
+L08-P024,Data and AI,Afaan Oromo Text Dataset Organizer,08_Data_AI/024_afaan_oromo_text_dataset_organizer
+L08-P025,Data and AI,Multilingual Search Prototype,08_Data_AI/025_multilingual_search_prototype
+L08-P026,Data and AI,Image Dataset Label Manager,08_Data_AI/026_image_dataset_label_manager
+L08-P027,Data and AI,Image Annotation Exporter,08_Data_AI/027_image_annotation_exporter
+L08-P028,Data and AI,Image Classification Trainer Starter,08_Data_AI/028_image_classification_trainer_starter
+L08-P029,Data and AI,Transfer Learning Experiment,08_Data_AI/029_transfer_learning_experiment
+L08-P030,Data and AI,Model Confusion Matrix Viewer,08_Data_AI/030_model_confusion_matrix_viewer
+L08-P031,Data and AI,Object Detection Label Converter,08_Data_AI/031_object_detection_label_converter
+L08-P032,Data and AI,Image Caption Dataset Builder,08_Data_AI/032_image_caption_dataset_builder
+L08-P033,Data and AI,OCR Quality Evaluator,08_Data_AI/033_ocr_quality_evaluator
+L08-P034,Data and AI,Video Dataset Sampler,08_Data_AI/034_video_dataset_sampler
+L08-P035,Data and AI,Visual Similarity Search,08_Data_AI/035_visual_similarity_search
+L08-P036,Data and AI,Audio Dataset Label Manager,08_Data_AI/036_audio_dataset_label_manager
+L08-P037,Data and AI,Audio Feature Extractor,08_Data_AI/037_audio_feature_extractor
+L08-P038,Data and AI,Speech Dataset Cleaner,08_Data_AI/038_speech_dataset_cleaner
+L08-P039,Data and AI,Speaker Dataset Organizer,08_Data_AI/039_speaker_dataset_organizer
+L08-P040,Data and AI,Audio Classification Trainer Starter,08_Data_AI/040_audio_classification_trainer_starter
+L08-P041,Data and AI,Recommendation Metrics Evaluator,08_Data_AI/041_recommendation_metrics_evaluator
+L08-P042,Data and AI,Ranking Metrics Calculator,08_Data_AI/042_ranking_metrics_calculator
+L08-P043,Data and AI,Search Relevance Evaluator,08_Data_AI/043_search_relevance_evaluator
+L08-P044,Data and AI,Personalization Simulator,08_Data_AI/044_personalization_simulator
+L08-P045,Data and AI,A I Model Card Generator,08_Data_AI/045_a_i_model_card_generator
+L08-P046,Data and AI,Prompt Test Dataset Runner,08_Data_AI/046_prompt_test_dataset_runner
+L08-P047,Data and AI,LLM Response Evaluator,08_Data_AI/047_llm_response_evaluator
+L08-P048,Data and AI,Retrieval Evaluation Dashboard,08_Data_AI/048_retrieval_evaluation_dashboard
+L08-P049,Data and AI,RAG Citation Checker,08_Data_AI/049_rag_citation_checker
+L08-P050,Data and AI,Knowledge Graph Builder,08_Data_AI/050_knowledge_graph_builder
+L08-P051,Data and AI,Graph Centrality Explorer,08_Data_AI/051_graph_centrality_explorer
+L08-P052,Data and AI,Social Network Graph Analyzer,08_Data_AI/052_social_network_graph_analyzer
+L08-P053,Data and AI,Graph Route Finder,08_Data_AI/053_graph_route_finder
+L08-P054,Data and AI,Graph Community Detector,08_Data_AI/054_graph_community_detector
+L08-P055,Data and AI,Fraud Network Explorer,08_Data_AI/055_fraud_network_explorer
+L08-P056,Data and AI,Neural Network Playground,08_Data_AI/056_neural_network_playground
+L08-P057,Data and AI,Backpropagation Visualizer,08_Data_AI/057_backpropagation_visualizer
+L08-P058,Data and AI,CNN Shape Calculator,08_Data_AI/058_cnn_shape_calculator
+L08-P059,Data and AI,Attention Matrix Explorer,08_Data_AI/059_attention_matrix_explorer
+L08-P060,Data and AI,Transformer Token Budget Calculator,08_Data_AI/060_transformer_token_budget_calculator
+L08-P061,Data and AI,Reinforcement Learning Reward Viewer,08_Data_AI/061_reinforcement_learning_reward_viewer
+L08-P062,Data and AI,Bandit Experiment Simulator,08_Data_AI/062_bandit_experiment_simulator
+L08-P063,Data and AI,Model Drift Detector,08_Data_AI/063_model_drift_detector
+L08-P064,Data and AI,Data Drift Dashboard,08_Data_AI/064_data_drift_dashboard
+L08-P065,Data and AI,Fairness Metrics Explorer,08_Data_AI/065_fairness_metrics_explorer
+L08-P066,Data and AI,Experiment Reproducibility Checker,08_Data_AI/066_experiment_reproducibility_checker
+L08-P067,Data and AI,Dataset Version Manifest,08_Data_AI/067_dataset_version_manifest
+L08-P068,Data and AI,Feature Engineering Pipeline,08_Data_AI/068_feature_engineering_pipeline
+L08-P069,Data and AI,Model Packaging Starter,08_Data_AI/069_model_packaging_starter
+L08-P070,Data and AI,Inference API Benchmark,08_Data_AI/070_inference_api_benchmark
+L08-P071,Data and AI,Edge Model Export Checklist,08_Data_AI/071_edge_model_export_checklist
+L08-P072,Data and AI,Quantization Comparison Tool,08_Data_AI/072_quantization_comparison_tool
+L08-P073,Data and AI,Federated Dataset Simulator,08_Data_AI/073_federated_dataset_simulator
+L08-P074,Data and AI,Synthetic Data Generator,08_Data_AI/074_synthetic_data_generator
+L08-P075,Data and AI,Privacy Preserving Data Demo,08_Data_AI/075_privacy_preserving_data_demo
+L08-P076,Data and AI,Scientific Plot Generator,08_Data_AI/076_scientific_plot_generator
+L08-P077,Data and AI,Sensor Data Dashboard,08_Data_AI/077_sensor_data_dashboard
+L08-P078,Data and AI,IoT Telemetry Anomaly Viewer,08_Data_AI/078_iot_telemetry_anomaly_viewer
+L08-P079,Data and AI,Energy Demand Predictor,08_Data_AI/079_energy_demand_predictor
+L08-P080,Data and AI,Satellite Image Metadata Catalog,08_Data_AI/080_satellite_image_metadata_catalog
+L08-P081,Data and AI,Astronomy Light Curve Analyzer,08_Data_AI/081_astronomy_light_curve_analyzer
+L08-P082,Data and AI,Combustion Dataset Dashboard,08_Data_AI/082_combustion_dataset_dashboard
+L08-P083,Data and AI,Microgravity Experiment Catalog,08_Data_AI/083_microgravity_experiment_catalog
+L08-P084,Data and AI,Research Paper Metadata Organizer,08_Data_AI/084_research_paper_metadata_organizer
+L08-P085,Data and AI,Citation Network Explorer,08_Data_AI/085_citation_network_explorer
+L08-P086,Data and AI,Business KPI Dashboard,08_Data_AI/086_business_kpi_dashboard
+L08-P087,Data and AI,Operations Forecast Dashboard,08_Data_AI/087_operations_forecast_dashboard
+L08-P088,Data and AI,Public Transport Data Analyzer,08_Data_AI/088_public_transport_data_analyzer
+L08-P089,Data and AI,Education Outcomes Explorer,08_Data_AI/089_education_outcomes_explorer
+L08-P090,Data and AI,Agriculture Yield Dataset Lab,08_Data_AI/090_agriculture_yield_dataset_lab
+L08-P091,Data and AI,Water Quality Dataset Analyzer,08_Data_AI/091_water_quality_dataset_analyzer
+L08-P092,Data and AI,Air Quality Dashboard,08_Data_AI/092_air_quality_dashboard
+L08-P093,Data and AI,Climate Trend Explorer,08_Data_AI/093_climate_trend_explorer
+L08-P094,Data and AI,Geospatial Heatmap Data Prep,08_Data_AI/094_geospatial_heatmap_data_prep
+L08-P095,Data and AI,Disaster Response Data Dashboard,08_Data_AI/095_disaster_response_data_dashboard
+L08-P096,Data and AI,Data and AI Practice Project 096,08_Data_AI/096_data_and_ai_practice_project_096
+L08-P097,Data and AI,Data and AI Practice Project 097,08_Data_AI/097_data_and_ai_practice_project_097
+L08-P098,Data and AI,Data and AI Practice Project 098,08_Data_AI/098_data_and_ai_practice_project_098
+L08-P099,Data and AI,Data and AI Practice Project 099,08_Data_AI/099_data_and_ai_practice_project_099
+L08-P100,Data and AI,Data and AI Practice Project 100,08_Data_AI/100_data_and_ai_practice_project_100
+L09-P001,"Web, Automation and DevOps",Personal Portfolio Generator,09_Web_Automation_DevOps/001_personal_portfolio_generator
+L09-P002,"Web, Automation and DevOps",Static Blog Generator,09_Web_Automation_DevOps/002_static_blog_generator
+L09-P003,"Web, Automation and DevOps",Markdown Website Builder,09_Web_Automation_DevOps/003_markdown_website_builder
+L09-P004,"Web, Automation and DevOps",Resume Website Generator,09_Web_Automation_DevOps/004_resume_website_generator
+L09-P005,"Web, Automation and DevOps",Project Documentation Site,09_Web_Automation_DevOps/005_project_documentation_site
+L09-P006,"Web, Automation and DevOps",Flask Authentication Starter,09_Web_Automation_DevOps/006_flask_authentication_starter
+L09-P007,"Web, Automation and DevOps",Flask Admin Dashboard,09_Web_Automation_DevOps/007_flask_admin_dashboard
+L09-P008,"Web, Automation and DevOps",FastAPI Service Template,09_Web_Automation_DevOps/008_fastapi_service_template
+L09-P009,"Web, Automation and DevOps",Django REST Starter,09_Web_Automation_DevOps/009_django_rest_starter
+L09-P010,"Web, Automation and DevOps",GraphQL Learning API,09_Web_Automation_DevOps/010_graphql_learning_api
+L09-P011,"Web, Automation and DevOps",Webhook Receiver,09_Web_Automation_DevOps/011_webhook_receiver
+L09-P012,"Web, Automation and DevOps",Webhook Retry Queue,09_Web_Automation_DevOps/012_webhook_retry_queue
+L09-P013,"Web, Automation and DevOps",Form Submission API,09_Web_Automation_DevOps/013_form_submission_api
+L09-P014,"Web, Automation and DevOps",Feedback Collection Service,09_Web_Automation_DevOps/014_feedback_collection_service
+L09-P015,"Web, Automation and DevOps",URL Shortener Backend,09_Web_Automation_DevOps/015_url_shortener_backend
+L09-P016,"Web, Automation and DevOps",Bookmark Manager API,09_Web_Automation_DevOps/016_bookmark_manager_api
+L09-P017,"Web, Automation and DevOps",Reading List API,09_Web_Automation_DevOps/017_reading_list_api
+L09-P018,"Web, Automation and DevOps",Study Planner API,09_Web_Automation_DevOps/018_study_planner_api
+L09-P019,"Web, Automation and DevOps",Travel Itinerary API,09_Web_Automation_DevOps/019_travel_itinerary_api
+L09-P020,"Web, Automation and DevOps",Community Event API,09_Web_Automation_DevOps/020_community_event_api
+L09-P021,"Web, Automation and DevOps",Automated Daily Report,09_Web_Automation_DevOps/021_automated_daily_report
+L09-P022,"Web, Automation and DevOps",Folder Cleanup Assistant,09_Web_Automation_DevOps/022_folder_cleanup_assistant
+L09-P023,"Web, Automation and DevOps",Scheduled Backup Runner,09_Web_Automation_DevOps/023_scheduled_backup_runner
+L09-P024,"Web, Automation and DevOps",CSV Email Report Builder,09_Web_Automation_DevOps/024_csv_email_report_builder
+L09-P025,"Web, Automation and DevOps",Invoice PDF Batch Generator,09_Web_Automation_DevOps/025_invoice_pdf_batch_generator
+L09-P026,"Web, Automation and DevOps",Spreadsheet Cleanup Automation,09_Web_Automation_DevOps/026_spreadsheet_cleanup_automation
+L09-P027,"Web, Automation and DevOps",Image Batch Resizer,09_Web_Automation_DevOps/027_image_batch_resizer
+L09-P028,"Web, Automation and DevOps",Document Batch Converter,09_Web_Automation_DevOps/028_document_batch_converter
+L09-P029,"Web, Automation and DevOps",File Naming Standardizer,09_Web_Automation_DevOps/029_file_naming_standardizer
+L09-P030,"Web, Automation and DevOps",Photo Metadata Organizer,09_Web_Automation_DevOps/030_photo_metadata_organizer
+L09-P031,"Web, Automation and DevOps",Git Repository Activity Report,09_Web_Automation_DevOps/031_git_repository_activity_report
+L09-P032,"Web, Automation and DevOps",Git Commit Message Checker,09_Web_Automation_DevOps/032_git_commit_message_checker
+L09-P033,"Web, Automation and DevOps",Changelog Generator,09_Web_Automation_DevOps/033_changelog_generator
+L09-P034,"Web, Automation and DevOps",Release Notes Builder,09_Web_Automation_DevOps/034_release_notes_builder
+L09-P035,"Web, Automation and DevOps",Version Tag Helper,09_Web_Automation_DevOps/035_version_tag_helper
+L09-P036,"Web, Automation and DevOps",Python Package Starter,09_Web_Automation_DevOps/036_python_package_starter
+L09-P037,"Web, Automation and DevOps",CLI Package with Typer,09_Web_Automation_DevOps/037_cli_package_with_typer
+L09-P038,"Web, Automation and DevOps",Configurable CLI Utility,09_Web_Automation_DevOps/038_configurable_cli_utility
+L09-P039,"Web, Automation and DevOps",Plugin Based CLI,09_Web_Automation_DevOps/039_plugin_based_cli
+L09-P040,"Web, Automation and DevOps",Cross Platform Path Tool,09_Web_Automation_DevOps/040_cross_platform_path_tool
+L09-P041,"Web, Automation and DevOps",Dockerfile Best Practice Checker,09_Web_Automation_DevOps/041_dockerfile_best_practice_checker
+L09-P042,"Web, Automation and DevOps",Docker Compose Validator,09_Web_Automation_DevOps/042_docker_compose_validator
+L09-P043,"Web, Automation and DevOps",GitHub Actions Test Workflow,09_Web_Automation_DevOps/043_github_actions_test_workflow
+L09-P044,"Web, Automation and DevOps",CI Build Status Reporter,09_Web_Automation_DevOps/044_ci_build_status_reporter
+L09-P045,"Web, Automation and DevOps",Deployment Checklist CLI,09_Web_Automation_DevOps/045_deployment_checklist_cli
+L09-P046,"Web, Automation and DevOps",Environment Config Auditor,09_Web_Automation_DevOps/046_environment_config_auditor
+L09-P047,"Web, Automation and DevOps",Secrets Presence Checker,09_Web_Automation_DevOps/047_secrets_presence_checker
+L09-P048,"Web, Automation and DevOps",Dependency Pinning Reporter,09_Web_Automation_DevOps/048_dependency_pinning_reporter
+L09-P049,"Web, Automation and DevOps",License Compliance Report,09_Web_Automation_DevOps/049_license_compliance_report
+L09-P050,"Web, Automation and DevOps",Code Formatting Gate,09_Web_Automation_DevOps/050_code_formatting_gate
+L09-P051,"Web, Automation and DevOps",Local Website Uptime Monitor,09_Web_Automation_DevOps/051_local_website_uptime_monitor
+L09-P052,"Web, Automation and DevOps",Service Health Check Dashboard,09_Web_Automation_DevOps/052_service_health_check_dashboard
+L09-P053,"Web, Automation and DevOps",Log Rotation Manager,09_Web_Automation_DevOps/053_log_rotation_manager
+L09-P054,"Web, Automation and DevOps",Metrics Exporter,09_Web_Automation_DevOps/054_metrics_exporter
+L09-P055,"Web, Automation and DevOps",Alert Rule Simulator,09_Web_Automation_DevOps/055_alert_rule_simulator
+L09-P056,"Web, Automation and DevOps",Nginx Access Log Dashboard,09_Web_Automation_DevOps/056_nginx_access_log_dashboard
+L09-P057,"Web, Automation and DevOps",Reverse Proxy Config Notes,09_Web_Automation_DevOps/057_reverse_proxy_config_notes
+L09-P058,"Web, Automation and DevOps",TLS Renewal Reminder,09_Web_Automation_DevOps/058_tls_renewal_reminder
+L09-P059,"Web, Automation and DevOps",DNS Change Monitor,09_Web_Automation_DevOps/059_dns_change_monitor
+L09-P060,"Web, Automation and DevOps",Domain Portfolio Tracker,09_Web_Automation_DevOps/060_domain_portfolio_tracker
+L09-P061,"Web, Automation and DevOps",Cloud Cost CSV Analyzer,09_Web_Automation_DevOps/061_cloud_cost_csv_analyzer
+L09-P062,"Web, Automation and DevOps",Cloud Resource Tag Auditor,09_Web_Automation_DevOps/062_cloud_resource_tag_auditor
+L09-P063,"Web, Automation and DevOps",Infrastructure Inventory,09_Web_Automation_DevOps/063_infrastructure_inventory
+L09-P064,"Web, Automation and DevOps",Terraform Plan Summary,09_Web_Automation_DevOps/064_terraform_plan_summary
+L09-P065,"Web, Automation and DevOps",Ansible Inventory Manager,09_Web_Automation_DevOps/065_ansible_inventory_manager
+L09-P066,"Web, Automation and DevOps",Kubernetes YAML Catalog,09_Web_Automation_DevOps/066_kubernetes_yaml_catalog
+L09-P067,"Web, Automation and DevOps",Kubernetes Resource Reporter,09_Web_Automation_DevOps/067_kubernetes_resource_reporter
+L09-P068,"Web, Automation and DevOps",Container Log Collector,09_Web_Automation_DevOps/068_container_log_collector
+L09-P069,"Web, Automation and DevOps",Container Image Inventory,09_Web_Automation_DevOps/069_container_image_inventory
+L09-P070,"Web, Automation and DevOps",Deployment Rollback Planner,09_Web_Automation_DevOps/070_deployment_rollback_planner
+L09-P071,"Web, Automation and DevOps",SaaS Tenant Usage Reporter,09_Web_Automation_DevOps/071_saas_tenant_usage_reporter
+L09-P072,"Web, Automation and DevOps",Feature Flag Service,09_Web_Automation_DevOps/072_feature_flag_service
+L09-P073,"Web, Automation and DevOps",Usage Metering API,09_Web_Automation_DevOps/073_usage_metering_api
+L09-P074,"Web, Automation and DevOps",Subscription Plan Manager,09_Web_Automation_DevOps/074_subscription_plan_manager
+L09-P075,"Web, Automation and DevOps",Customer Support Ticket API,09_Web_Automation_DevOps/075_customer_support_ticket_api
+L09-P076,"Web, Automation and DevOps",Travel Booking Demo Backend,09_Web_Automation_DevOps/076_travel_booking_demo_backend
+L09-P077,"Web, Automation and DevOps",Tour Operator Admin API,09_Web_Automation_DevOps/077_tour_operator_admin_api
+L09-P078,"Web, Automation and DevOps",Trip Community Planner,09_Web_Automation_DevOps/078_trip_community_planner
+L09-P079,"Web, Automation and DevOps",Chapa Payment Mock Integration,09_Web_Automation_DevOps/079_chapa_payment_mock_integration
+L09-P080,"Web, Automation and DevOps",Payment Webhook Verification Lab,09_Web_Automation_DevOps/080_payment_webhook_verification_lab
+L09-P081,"Web, Automation and DevOps",Booking Commission Ledger,09_Web_Automation_DevOps/081_booking_commission_ledger
+L09-P082,"Web, Automation and DevOps",Refund Workflow Simulator,09_Web_Automation_DevOps/082_refund_workflow_simulator
+L09-P083,"Web, Automation and DevOps",Multilingual Content Manager,09_Web_Automation_DevOps/083_multilingual_content_manager
+L09-P084,"Web, Automation and DevOps",Translation Key Auditor,09_Web_Automation_DevOps/084_translation_key_auditor
+L09-P085,"Web, Automation and DevOps",Accessibility Checklist Reporter,09_Web_Automation_DevOps/085_accessibility_checklist_reporter
+L09-P086,"Web, Automation and DevOps",SEO Metadata Auditor,09_Web_Automation_DevOps/086_seo_metadata_auditor
+L09-P087,"Web, Automation and DevOps",Sitemap Generator,09_Web_Automation_DevOps/087_sitemap_generator
+L09-P088,"Web, Automation and DevOps",Robots File Generator,09_Web_Automation_DevOps/088_robots_file_generator
+L09-P089,"Web, Automation and DevOps",Broken Image Checker,09_Web_Automation_DevOps/089_broken_image_checker
+L09-P090,"Web, Automation and DevOps",Website Link Audit Report,09_Web_Automation_DevOps/090_website_link_audit_report
+L09-P091,"Web, Automation and DevOps",Browser Automation Test Plan,09_Web_Automation_DevOps/091_browser_automation_test_plan
+L09-P092,"Web, Automation and DevOps",Playwright UI Test Starter,09_Web_Automation_DevOps/092_playwright_ui_test_starter
+L09-P093,"Web, Automation and DevOps",Form Regression Test Suite,09_Web_Automation_DevOps/093_form_regression_test_suite
+L09-P094,"Web, Automation and DevOps",Accessibility Smoke Test,09_Web_Automation_DevOps/094_accessibility_smoke_test
+L09-P095,"Web, Automation and DevOps",Cross Browser Test Matrix,09_Web_Automation_DevOps/095_cross_browser_test_matrix
+L09-P096,"Web, Automation and DevOps","Web, Automation and DevOps Practice Project 096",09_Web_Automation_DevOps/096_web__automation_and_devops_practice_project_096
+L09-P097,"Web, Automation and DevOps","Web, Automation and DevOps Practice Project 097",09_Web_Automation_DevOps/097_web__automation_and_devops_practice_project_097
+L09-P098,"Web, Automation and DevOps","Web, Automation and DevOps Practice Project 098",09_Web_Automation_DevOps/098_web__automation_and_devops_practice_project_098
+L09-P099,"Web, Automation and DevOps","Web, Automation and DevOps Practice Project 099",09_Web_Automation_DevOps/099_web__automation_and_devops_practice_project_099
+L09-P100,"Web, Automation and DevOps","Web, Automation and DevOps Practice Project 100",09_Web_Automation_DevOps/100_web__automation_and_devops_practice_project_100
+L10-P001,Real-World Capstones,Personal Finance Manager,10_Real_World_Capstones/001_personal_finance_manager
+L10-P002,Real-World Capstones,Student Learning Management System,10_Real_World_Capstones/002_student_learning_management_system
+L10-P003,Real-World Capstones,School Attendance Platform,10_Real_World_Capstones/003_school_attendance_platform
+L10-P004,Real-World Capstones,Library Management Platform,10_Real_World_Capstones/004_library_management_platform
+L10-P005,Real-World Capstones,Clinic Appointment Demo,10_Real_World_Capstones/005_clinic_appointment_demo
+L10-P006,Real-World Capstones,Small Business Inventory Platform,10_Real_World_Capstones/006_small_business_inventory_platform
+L10-P007,Real-World Capstones,Point of Sale Learning App,10_Real_World_Capstones/007_point_of_sale_learning_app
+L10-P008,Real-World Capstones,Restaurant Order Management,10_Real_World_Capstones/008_restaurant_order_management
+L10-P009,Real-World Capstones,Hotel Booking Platform,10_Real_World_Capstones/009_hotel_booking_platform
+L10-P010,Real-World Capstones,Tourism Agency Management,10_Real_World_Capstones/010_tourism_agency_management
+L10-P011,Real-World Capstones,TravelVerse Ethiopia Prototype,10_Real_World_Capstones/011_travelverse_ethiopia_prototype
+L10-P012,Real-World Capstones,Community Trip Matching Platform,10_Real_World_Capstones/012_community_trip_matching_platform
+L10-P013,Real-World Capstones,Event Ticketing Platform,10_Real_World_Capstones/013_event_ticketing_platform
+L10-P014,Real-World Capstones,Online Course Platform,10_Real_World_Capstones/014_online_course_platform
+L10-P015,Real-World Capstones,Freelancer Portfolio Platform,10_Real_World_Capstones/015_freelancer_portfolio_platform
+L10-P016,Real-World Capstones,Job Application Tracker,10_Real_World_Capstones/016_job_application_tracker
+L10-P017,Real-World Capstones,Scholarship Application Organizer,10_Real_World_Capstones/017_scholarship_application_organizer
+L10-P018,Real-World Capstones,Research Project Manager,10_Real_World_Capstones/018_research_project_manager
+L10-P019,Real-World Capstones,Digital Library Search,10_Real_World_Capstones/019_digital_library_search
+L10-P020,Real-World Capstones,Document Management System,10_Real_World_Capstones/020_document_management_system
+L10-P021,Real-World Capstones,Secure Notes and Password Manager,10_Real_World_Capstones/021_secure_notes_and_password_manager
+L10-P022,Real-World Capstones,Home IoT Monitoring Dashboard,10_Real_World_Capstones/022_home_iot_monitoring_dashboard
+L10-P023,Real-World Capstones,Smart Agriculture Monitoring,10_Real_World_Capstones/023_smart_agriculture_monitoring
+L10-P024,Real-World Capstones,Water Tank Monitoring Simulator,10_Real_World_Capstones/024_water_tank_monitoring_simulator
+L10-P025,Real-World Capstones,Solar Energy Monitoring,10_Real_World_Capstones/025_solar_energy_monitoring
+L10-P026,Real-World Capstones,Campus Network Management Dashboard,10_Real_World_Capstones/026_campus_network_management_dashboard
+L10-P027,Real-World Capstones,Network Configuration Archive,10_Real_World_Capstones/027_network_configuration_archive
+L10-P028,Real-World Capstones,IT Help Desk Ticketing,10_Real_World_Capstones/028_it_help_desk_ticketing
+L10-P029,Real-World Capstones,Device Lifecycle Management,10_Real_World_Capstones/029_device_lifecycle_management
+L10-P030,Real-World Capstones,Data Center Asset Register,10_Real_World_Capstones/030_data_center_asset_register
+L10-P031,Real-World Capstones,Cybersecurity Operations Dashboard,10_Real_World_Capstones/031_cybersecurity_operations_dashboard
+L10-P032,Real-World Capstones,Incident Response Management Platform,10_Real_World_Capstones/032_incident_response_management_platform
+L10-P033,Real-World Capstones,Vulnerability Management Platform,10_Real_World_Capstones/033_vulnerability_management_platform
+L10-P034,Real-World Capstones,Security Awareness Learning Portal,10_Real_World_Capstones/034_security_awareness_learning_portal
+L10-P035,Real-World Capstones,Digital Forensics Case System,10_Real_World_Capstones/035_digital_forensics_case_system
+L10-P036,Real-World Capstones,IoT Security Monitoring Platform,10_Real_World_Capstones/036_iot_security_monitoring_platform
+L10-P037,Real-World Capstones,Embedded Telemetry Gateway,10_Real_World_Capstones/037_embedded_telemetry_gateway
+L10-P038,Real-World Capstones,Firmware Update Management Simulator,10_Real_World_Capstones/038_firmware_update_management_simulator
+L10-P039,Real-World Capstones,Robotics Fleet Dashboard,10_Real_World_Capstones/039_robotics_fleet_dashboard
+L10-P040,Real-World Capstones,Robot Simulation Control Center,10_Real_World_Capstones/040_robot_simulation_control_center
+L10-P041,Real-World Capstones,AI Research Assistant with Sources,10_Real_World_Capstones/041_ai_research_assistant_with_sources
+L10-P042,Real-World Capstones,Multilingual Knowledge Assistant,10_Real_World_Capstones/042_multilingual_knowledge_assistant
+L10-P043,Real-World Capstones,Ethiopian Tourism Recommendation Engine,10_Real_World_Capstones/043_ethiopian_tourism_recommendation_engine
+L10-P044,Real-World Capstones,Satellite Data Research Portal,10_Real_World_Capstones/044_satellite_data_research_portal
+L10-P045,Real-World Capstones,Space Experiment Data Dashboard,10_Real_World_Capstones/045_space_experiment_data_dashboard
+L10-P046,Real-World Capstones,Combustion Research Analytics Platform,10_Real_World_Capstones/046_combustion_research_analytics_platform
+L10-P047,Real-World Capstones,Climate Data Intelligence Platform,10_Real_World_Capstones/047_climate_data_intelligence_platform
+L10-P048,Real-World Capstones,Agriculture Market Insights,10_Real_World_Capstones/048_agriculture_market_insights
+L10-P049,Real-World Capstones,Public Health Data Explorer,10_Real_World_Capstones/049_public_health_data_explorer
+L10-P050,Real-World Capstones,Education Analytics Platform,10_Real_World_Capstones/050_education_analytics_platform
+L10-P051,Real-World Capstones,Ethiopian Language Learning App,10_Real_World_Capstones/051_ethiopian_language_learning_app
+L10-P052,Real-World Capstones,Amharic Vocabulary Trainer,10_Real_World_Capstones/052_amharic_vocabulary_trainer
+L10-P053,Real-World Capstones,Afaan Oromo Vocabulary Trainer,10_Real_World_Capstones/053_afaan_oromo_vocabulary_trainer
+L10-P054,Real-World Capstones,Multilingual Translation Memory,10_Real_World_Capstones/054_multilingual_translation_memory
+L10-P055,Real-World Capstones,Accessible Reading Assistant,10_Real_World_Capstones/055_accessible_reading_assistant
+L10-P056,Real-World Capstones,Local Marketplace Backend,10_Real_World_Capstones/056_local_marketplace_backend
+L10-P057,Real-World Capstones,Microloan Repayment Simulator,10_Real_World_Capstones/057_microloan_repayment_simulator
+L10-P058,Real-World Capstones,Cooperative Savings Ledger,10_Real_World_Capstones/058_cooperative_savings_ledger
+L10-P059,Real-World Capstones,Small Business Accounting,10_Real_World_Capstones/059_small_business_accounting
+L10-P060,Real-World Capstones,Double Entry Ledger Platform,10_Real_World_Capstones/060_double_entry_ledger_platform
+L10-P061,Real-World Capstones,Subscription SaaS Starter,10_Real_World_Capstones/061_subscription_saas_starter
+L10-P062,Real-World Capstones,Multi Tenant SaaS Admin,10_Real_World_Capstones/062_multi_tenant_saas_admin
+L10-P063,Real-World Capstones,API Developer Portal,10_Real_World_Capstones/063_api_developer_portal
+L10-P064,Real-World Capstones,Realtime Collaboration Workspace,10_Real_World_Capstones/064_realtime_collaboration_workspace
+L10-P065,Real-World Capstones,Workflow Automation Platform,10_Real_World_Capstones/065_workflow_automation_platform
+L10-P066,Real-World Capstones,Cloud File Organizer,10_Real_World_Capstones/066_cloud_file_organizer
+L10-P067,Real-World Capstones,Backup and Recovery Platform,10_Real_World_Capstones/067_backup_and_recovery_platform
+L10-P068,Real-World Capstones,Privacy Rights Request Portal,10_Real_World_Capstones/068_privacy_rights_request_portal
+L10-P069,Real-World Capstones,Compliance Audit Workspace,10_Real_World_Capstones/069_compliance_audit_workspace
+L10-P070,Real-World Capstones,Open Source Contribution Tracker,10_Real_World_Capstones/070_open_source_contribution_tracker
+L10-P071,Real-World Capstones,Smart City Sensor Dashboard,10_Real_World_Capstones/071_smart_city_sensor_dashboard
+L10-P072,Real-World Capstones,Public Transport Route Planner,10_Real_World_Capstones/072_public_transport_route_planner
+L10-P073,Real-World Capstones,Emergency Resource Directory,10_Real_World_Capstones/073_emergency_resource_directory
+L10-P074,Real-World Capstones,Disaster Coordination Dashboard,10_Real_World_Capstones/074_disaster_coordination_dashboard
+L10-P075,Real-World Capstones,Geospatial Community Map,10_Real_World_Capstones/075_geospatial_community_map
+L10-P076,Real-World Capstones,Ethiopian Heritage Archive,10_Real_World_Capstones/076_ethiopian_heritage_archive
+L10-P077,Real-World Capstones,Museum Collection Catalog,10_Real_World_Capstones/077_museum_collection_catalog
+L10-P078,Real-World Capstones,Cultural Event Discovery,10_Real_World_Capstones/078_cultural_event_discovery
+L10-P079,Real-World Capstones,Eco Tourism Impact Tracker,10_Real_World_Capstones/079_eco_tourism_impact_tracker
+L10-P080,Real-World Capstones,Responsible Tourism Platform,10_Real_World_Capstones/080_responsible_tourism_platform
+L10-P081,Real-World Capstones,Research Paper Recommender,10_Real_World_Capstones/081_research_paper_recommender
+L10-P082,Real-World Capstones,Scientific Experiment Notebook,10_Real_World_Capstones/082_scientific_experiment_notebook
+L10-P083,Real-World Capstones,Dataset Catalog and Governance,10_Real_World_Capstones/083_dataset_catalog_and_governance
+L10-P084,Real-World Capstones,ML Model Lifecycle Platform,10_Real_World_Capstones/084_ml_model_lifecycle_platform
+L10-P085,Real-World Capstones,MLOps Monitoring Dashboard,10_Real_World_Capstones/085_mlops_monitoring_dashboard
+L10-P086,Real-World Capstones,Edge AI Device Manager,10_Real_World_Capstones/086_edge_ai_device_manager
+L10-P087,Real-World Capstones,Federated Learning Research Demo,10_Real_World_Capstones/087_federated_learning_research_demo
+L10-P088,Real-World Capstones,Computer Vision Inspection System,10_Real_World_Capstones/088_computer_vision_inspection_system
+L10-P089,Real-World Capstones,Audio Event Monitoring Demo,10_Real_World_Capstones/089_audio_event_monitoring_demo
+L10-P090,Real-World Capstones,Document OCR Workflow,10_Real_World_Capstones/090_document_ocr_workflow
+L10-P091,Real-World Capstones,Production Observability Platform,10_Real_World_Capstones/091_production_observability_platform
+L10-P092,Real-World Capstones,Distributed Job Scheduler,10_Real_World_Capstones/092_distributed_job_scheduler
+L10-P093,Real-World Capstones,Event Driven Commerce Backend,10_Real_World_Capstones/093_event_driven_commerce_backend
+L10-P094,Real-World Capstones,Marketplace Payment Ledger,10_Real_World_Capstones/094_marketplace_payment_ledger
+L10-P095,Real-World Capstones,Enterprise Resource Planning Lite,10_Real_World_Capstones/095_enterprise_resource_planning_lite
+L10-P096,Real-World Capstones,API Security Testing Dashboard,10_Real_World_Capstones/096_api_security_testing_dashboard
+L10-P097,Real-World Capstones,Secure Software Delivery Platform,10_Real_World_Capstones/097_secure_software_delivery_platform
+L10-P098,Real-World Capstones,Threat Intelligence Knowledge Base,10_Real_World_Capstones/098_threat_intelligence_knowledge_base
+L10-P099,Real-World Capstones,Network Traffic Analytics Platform,10_Real_World_Capstones/099_network_traffic_analytics_platform
+L10-P100,Real-World Capstones,Capstone Project Showcase,10_Real_World_Capstones/100_capstone_project_showcase
